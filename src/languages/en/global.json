@@ -42,9 +42,9 @@
   },
   "home": {
     "hero": {
-      "chip": "Cali, Colombia · Sustainable energy",
-      "title-accent": "Solar energy in Cali",
-      "title-rest": " for your home, business or institution.",
+      "chip": "Based in Cali · We install across Colombia",
+      "title-accent": "Solar energy across Colombia",
+      "title-rest": " for your home, business or institution",
       "subtitle": "We design and install photovoltaic and solar thermal systems, with regulatory compliance and high-quality engineering.",
       "services": "See services",
       "scroll-down": "Scroll to content"
@@ -92,8 +92,8 @@
     },
     "overview": {
       "chip": "What we do",
-      "title-before": "Solar services in ",
-      "title-accent": "Cali",
+      "title-before": "Solar services across ",
+      "title-accent": "Colombia",
       "title-after": "",
       "intro": "Soltherra designs, installs and maintains solar panels and solar water heaters for homes, businesses and institutions in Cali and across Colombia. These are our services; each one is detailed on the services page.",
       "items": {
@@ -162,9 +162,9 @@
   },
   "engineering": {
     "chip": "Engineering and procedures",
-    "title-before": "Solar panels and water heaters from Cali, ",
+    "title-before": "Solar panel and water heater installation ",
     "title-accent": "with engineering",
-    "title-after": " and permits",
+    "title-after": " and permits across Colombia",
     "subtitle": "We take care of the technical side and the procedures so your system operates with regulatory backing.",
     "items": [
       {
@@ -291,8 +291,8 @@
   "how-it-works": {
     "tour": {
       "chip": "How it works",
-      "title-before": "How ",
-      "title-accent": "solar energy",
+      "title-before": "How a photovoltaic ",
+      "title-accent": "solar system",
       "title-after": " works",
       "scene-label": "3D scene: the sun lights up the solar panel on the roof, the energy passes through the inverter and the windows of the house light up",
       "spin-on": "Slide the house · Tap to release",
@@ -390,8 +390,8 @@
   },
   "works": {
     "chip": "Real projects",
-    "title-before": "Our solar projects in ",
-    "title-accent": "Cali",
+    "title-before": "Our ",
+    "title-accent": "real solar projects",
     "subtitle": "Choose the type of installation and see the projects carried out by Soltherra.",
     "tablist-label": "Type of project",
     "categories": {
@@ -603,7 +603,7 @@
         "Equipment sales for your project"
       ],
       "message": "Message (optional)",
-      "message-placeholder": "E.g. house of 4 people in Cali",
+      "message-placeholder": "E.g. house of 4 people in my city",
       "consent-before": "I authorize the processing of my data to receive a quote, according to the",
       "consent-link": "privacy policy",
       "consent-after": ".",
@@ -708,23 +708,23 @@
       "description": "Soltherra, solar energy company based in Cali, Colombia. We install solar panels, solar water heaters and pool heating across the country."
     },
     "servicios": {
-      "title": "Solar panel installation in Cali | Soltherra",
-      "description": "We install solar panels, solar water heaters, pool heating and EV chargers in Cali and across Colombia, including permits and maintenance."
+      "title": "Solar panel installation in Colombia | Soltherra",
+      "description": "We design and install solar panels, solar water heaters, pool heating and EV chargers across Colombia, with permits and maintenance."
     },
     "como-funciona": {
       "title": "How a photovoltaic solar system works | Soltherra",
       "description": "How a solar system turns sunlight into electricity for your home or business, and how we work: engineering, permits, installation and monitoring."
     },
     "trabajos": {
-      "title": "Solar panel projects in Cali | Soltherra",
-      "description": "Photos of real Soltherra installations, a company based in Cali: panels, inverters, batteries, solar thermal collectors and maintenance."
+      "title": "Solar panel installation projects | Soltherra",
+      "description": "Photos of real Soltherra installations: panels, inverters, batteries, solar thermal collectors and maintenance of solar systems."
     },
     "contacto": {
-      "title": "Solar panel quote in Cali | Soltherra",
-      "description": "Request a quote for your solar system on WhatsApp at +57 313 813 0046 or visit us at Calle 28 N.º 86-70, Cali. An expert will reply."
+      "title": "Get a solar panel quote in Colombia | Soltherra",
+      "description": "Message us on WhatsApp at +57 313 813 0046 and an expert will reply to your solar project, or visit our office at Calle 28 N.º 86-70, Cali."
     },
     "privacidad": {
-      "title": "Privacy policy | Soltherra",
+      "title": "Privacy policy and personal data | Soltherra",
       "description": "How Soltherra S.A.S. handles the data you leave in the contact form: what is used, for what, where it ends up and how to exercise your rights."
     }
   },

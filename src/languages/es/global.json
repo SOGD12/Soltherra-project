@@ -42,9 +42,9 @@
   },
   "home": {
     "hero": {
-      "chip": "Cali, Colombia · Energía sostenible",
-      "title-accent": "Energía solar en Cali",
-      "title-rest": " para tu hogar, empresa o institución.",
+      "chip": "Sede en Cali · Instalamos en todo Colombia",
+      "title-accent": "Energía solar en todo Colombia",
+      "title-rest": " para tu hogar, empresa o institución",
       "subtitle": "Diseñamos e instalamos sistemas solares fotovoltaicos y solares térmicos, con cumplimiento normativo e ingeniería de alta calidad.",
       "services": "Ver servicios",
       "scroll-down": "Bajar al contenido"
@@ -93,7 +93,7 @@
     "overview": {
       "chip": "Qué hacemos",
       "title-before": "Servicios solares en ",
-      "title-accent": "Cali",
+      "title-accent": "todo Colombia",
       "title-after": "",
       "intro": "Soltherra diseña, instala y mantiene paneles solares y calentadores solares para hogares, empresas e instituciones en Cali y en todo Colombia. Estos son nuestros servicios; cada uno tiene su detalle en la página de servicios.",
       "items": {
@@ -162,9 +162,9 @@
   },
   "engineering": {
     "chip": "Ingeniería y trámites",
-    "title-before": "Paneles y calentadores solares desde Cali, ",
+    "title-before": "Instalación de paneles y calentadores solares ",
     "title-accent": "con ingeniería",
-    "title-after": " y trámites",
+    "title-after": " y trámites en todo Colombia",
     "subtitle": "Nos encargamos de la parte técnica y de los trámites para que tu sistema opere con respaldo normativo.",
     "items": [
       {
@@ -291,9 +291,9 @@
   "how-it-works": {
     "tour": {
       "chip": "Cómo funciona",
-      "title-before": "Así funciona la energía ",
+      "title-before": "Cómo funciona un sistema ",
       "title-accent": "solar",
-      "title-after": "",
+      "title-after": " fotovoltaico",
       "scene-label": "Escena en 3D: el sol ilumina el panel solar del techo, la energía pasa por el inversor y se encienden las ventanas de la casa",
       "spin-on": "Desliza la casa · Toca para soltar",
       "spin-off": "Toca para girar la casa",
@@ -390,8 +390,8 @@
   },
   "works": {
     "chip": "Obras reales",
-    "title-before": "Nuestros proyectos solares en ",
-    "title-accent": "Cali",
+    "title-before": "Nuestros proyectos solares ",
+    "title-accent": "reales",
     "subtitle": "Elige el tipo de instalación y mira las obras realizadas por Soltherra.",
     "tablist-label": "Tipo de trabajo",
     "categories": {
@@ -457,7 +457,7 @@
         "Venta de equipos para tu proyecto"
       ],
       "message": "Mensaje (opcional)",
-      "message-placeholder": "Ej. casa de 4 personas en Cali",
+      "message-placeholder": "Ej. casa de 4 personas en mi ciudad",
       "consent-before": "Autorizo el tratamiento de mis datos para recibir una cotización, según la",
       "consent-link": "política de privacidad",
       "consent-after": ".",
@@ -558,27 +558,27 @@
       "description": "Soltherra, empresa de energía solar con sede en Cali. Instalamos paneles solares, calentadores solares y climatización de piscinas en todo el país."
     },
     "servicios": {
-      "title": "Instalación de paneles solares en Cali | Soltherra",
-      "description": "Instalamos paneles solares, calentadores solares, climatización de piscinas y cargadores eléctricos en Cali y en todo el país, con trámites y mantenimiento."
+      "title": "Instalación de paneles solares en Colombia | Soltherra",
+      "description": "Diseñamos e instalamos paneles solares, calentadores, climatización de piscinas y cargadores eléctricos en todo el país, con trámites y mantenimiento."
     },
     "como-funciona": {
       "title": "Cómo funciona un sistema solar fotovoltaico | Soltherra",
       "description": "Así convierte un sistema solar la luz en electricidad para tu casa o empresa, y así trabajamos: ingeniería, trámites, instalación y monitoreo."
     },
     "trabajos": {
-      "title": "Proyectos de paneles solares en Cali | Soltherra",
-      "description": "Fotos de instalaciones reales de Soltherra, empresa con sede en Cali: paneles, inversores, baterías, colectores térmicos y mantenimiento."
+      "title": "Proyectos de instalación de paneles solares | Soltherra",
+      "description": "Fotos de instalaciones reales de Soltherra: paneles, inversores, baterías, colectores térmicos y mantenimiento de sistemas solares."
     },
     "contacto": {
-      "title": "Cotización de paneles solares en Cali | Soltherra",
-      "description": "Pide la cotización de tu sistema solar por WhatsApp al +57 313 813 0046 o visítanos en la Calle 28 N.º 86-70, Cali. Respuesta de un experto."
+      "title": "Cotiza paneles solares en Colombia | Soltherra",
+      "description": "Escríbenos por WhatsApp al +57 313 813 0046 y un experto te responde, o visita nuestra sede en la Calle 28 N.º 86-70, Cali."
     },
     "terminos": {
       "title": "Términos y condiciones | Soltherra",
       "description": "Condiciones de uso del sitio web de Soltherra S.A.S.: alcance de la información, cotizaciones, propiedad intelectual y ley aplicable."
     },
     "privacidad": {
-      "title": "Política de privacidad | Soltherra",
+      "title": "Política de privacidad y datos personales | Soltherra",
       "description": "Cómo trata Soltherra S.A.S. los datos que dejas en el formulario de contacto: qué se usa, para qué, dónde queda y cómo ejercer tus derechos."
     }
   },
