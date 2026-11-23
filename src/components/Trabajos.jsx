@@ -149,6 +149,7 @@ export default function Trabajos() {
               {t('works.title-before')}<em className="acento">{t('works.title-accent')}</em>
             </h1>
           </div>
+          <p>{t('works.subtitle')}</p>
         </div>
         <h2 className="sr">{t('works.gallery-title')}</h2>
         <div className="trabajos__barra">
@@ -234,7 +235,57 @@ export default function Trabajos() {
             ))}
           </div>
         </div>
+        <CatalogoTrabajos trabajos={trabajos} />
       </div>
     </section>
+  )
+}
+
+// Todas las obras como texto, agrupadas por tipo de sistema: el carrusel solo pinta las de la pestaña abierta, así que
+// sin esto el HTML pre-renderizado casi no tendría texto. Solo se muestra lo que ya hay: título, tipo y la descripción de la foto.
+// TODO(cliente): ciudad o zona de cada obra; trabajos.json no la trae y no se inventa.
+function CatalogoTrabajos({ trabajos }) {
+  const { t } = useTranslation('global')
+  return (
+    <div className="catalogo">
+      <div className="catalogo__cabeza">
+        <div>
+          <h2>{t('works.catalog.title')}</h2>
+          <p className="catalogo__intro">{t('works.catalog.intro')}</p>
+        </div>
+        <div className="catalogo__zona">
+          <span className="catalogo__zona-icono" aria-hidden="true">
+            <Icono nombre="location_on" />
+          </span>
+          <p className="catalogo__zona-titulo">{t('works.catalog.coverage-title')}</p>
+          <p>{t('works.catalog.coverage-text')}</p>
+        </div>
+      </div>
+      <div className="catalogo__grupos">
+        {categorias.map(([clave, icono]) => {
+          const obras = trabajos.filter((w) => w.categoria === clave)
+          if (!obras.length) return null
+          return (
+            <section key={clave} className="catalogo__grupo">
+              <header>
+                <span className="catalogo__icono" aria-hidden="true">
+                  <Icono nombre={icono} />
+                </span>
+                <h3>{t(`works.categories.${clave}`)}</h3>
+                <span className="catalogo__cuenta">{obras.length}</span>
+              </header>
+              <ul>
+                {obras.map((w) => (
+                  <li key={w.id}>
+                    <h4>{t(`works.items.${w.id}.title`, { defaultValue: w.titulo })}</h4>
+                    <p>{t(`works.items.${w.id}.alt`, { defaultValue: w.alt })}</p>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )
+        })}
+      </div>
+    </div>
   )
 }

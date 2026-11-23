@@ -264,3 +264,9 @@ main {
 .formulario__acepto a {
   text-decoration: underline;
 }
+
+.contacto__siguiente {
+  margin: 0 0 clamp(24px, 3vw, 32px);
+  max-width: 52ch;
+  color: var(--texto-claro-suave);
+}

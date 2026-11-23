@@ -439,6 +439,104 @@
   }
 }
 
+/* ---------- Resumen de Inicio: servicios y proceso ---------- */
+
+.soluciones:has(+ .resumen) {
+  padding-bottom: 0;
+}
+.resumen {
+  padding-top: clamp(56px, 8vw, 112px);
+  padding-bottom: 0;
+}
+.resumen--proceso {
+  padding-bottom: clamp(24px, 4vw, 56px);
+}
+.resumen .titulo-seccion p {
+  max-width: 62ch;
+}
+.resumen__lista,
+.resumen__pasos {
+  display: grid;
+  gap: 14px;
+}
+.resumen__tarjeta,
+.resumen__paso {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: clamp(22px, 3vw, 32px);
+  background: var(--piedra);
+  border-radius: var(--r-tarjeta);
+}
+.resumen__tarjeta h3,
+.resumen__paso h3 {
+  font-family: var(--display);
+  font-size: clamp(1.3rem, 1.05rem + 1vw, 1.7rem);
+  font-stretch: 106%;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+.resumen__tarjeta p,
+.resumen__paso p {
+  margin: 0;
+  color: var(--texto-suave);
+}
+.resumen__tarjeta .enlace {
+  margin-top: auto;
+}
+.resumen__icono,
+.resumen__num {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--menta);
+  color: var(--hoja);
+  font-family: var(--display);
+  font-weight: 700;
+}
+.resumen--proceso .enlace {
+  margin-top: clamp(20px, 3vw, 32px);
+}
+@media (min-width: 640px) {
+  .resumen__lista {
+    grid-template-columns: 1fr 1fr;
+  }
+  /* La última tarjeta, si queda sola en su fila, se centra */
+  .resumen__tarjeta:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 7px);
+  }
+  .resumen__pasos {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (min-width: 900px) {
+  /* Seis columnas: cada tarjeta ocupa dos, y las dos últimas quedan centradas bajo las tres primeras */
+  .resumen__lista {
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+  }
+  .resumen__tarjeta {
+    grid-column: span 2;
+  }
+  .resumen__tarjeta:nth-child(4) {
+    grid-column: 2 / span 2;
+  }
+  .resumen__tarjeta:last-child:nth-child(odd) {
+    grid-column: span 2;
+    width: auto;
+  }
+  .resumen__pasos {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+  }
+}
+
 /* Soluciones y el cierre comparten fondo: el hueco entre ambos es uno solo, y el cierre queda cerca del pie */
 
 .soluciones:has(+ .cierre) {

@@ -3,6 +3,7 @@ import Cinta from './components/Cinta.jsx'
 import Nosotros from './components/Nosotros.jsx'
 import MisionVision from './components/MisionVision.jsx'
 import Soluciones from './components/Soluciones.jsx'
+import Resumen from './components/Resumen.jsx'
 import Cierre from './components/Cierre.jsx'
 import Gestiones from './components/Gestiones.jsx'
 import Servicios from './components/Servicios.jsx'
@@ -38,6 +39,7 @@ export const CONTENIDO_DE_PAGINA = {
       <Nosotros />
       <MisionVision />
       <Soluciones />
+      <Resumen />
       <Guia pagina="inicio" />
       <Cierre />
     </>

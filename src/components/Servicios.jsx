@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { Icono } from './Iconos.jsx'
-import { BotonWA, Chip } from './Comunes.jsx'
+import { BotonWA, Chip, LlamadaExperto } from './Comunes.jsx'
 import fotosServicio from '../data/imagenes/servicios.json'
 
 function Lista({ items }) {
@@ -40,6 +40,8 @@ function Servicio({ id, clave, inversa, panoramica, icono, fotos }) {
           </Chip>
           <h2 data-titulo>{t(`services.${clave}.title`)}</h2>
           <p>{t(`services.${clave}.text`)}</p>
+          <p>{t(`services.${clave}.audience`)}</p>
+          <p>{t(`services.${clave}.process`)}</p>
           <Lista items={t(`services.${clave}.list`, { returnObjects: true })} />
           <p className="servicio__cierre">{t(`services.${clave}.closing`)}</p>
           <BotonWA texto={t('whatsapp.expert')} mensaje={t(`services.${clave}.message`)} />
@@ -67,6 +69,7 @@ export default function Servicios() {
       <Servicio id="carga-ev" clave="ev" inversa icono="ev_station" fotos="carga-ev" />
       <Servicio id="mantenimiento" clave="maintenance" icono="build" fotos="mantenimiento" />
       <Servicio id="tramites" clave="procedures" inversa icono="receipt_long" fotos="tramites" />
+      <LlamadaExperto clave="services.expert" />
     </>
   )
 }

@@ -90,6 +90,70 @@
         "ev": "Carga de vehículos eléctricos"
       }
     },
+    "overview": {
+      "chip": "Qué hacemos",
+      "title-before": "Servicios solares en ",
+      "title-accent": "Cali",
+      "title-after": "",
+      "intro": "Soltherra diseña, instala y mantiene paneles solares y calentadores solares para hogares, empresas e instituciones en Cali y en todo Colombia. Estos son nuestros servicios; cada uno tiene su detalle en la página de servicios.",
+      "items": {
+        "photovoltaic": {
+          "title": "Sistemas fotovoltaicos",
+          "text": "Diseñamos e instalamos paneles solares fotovoltaicos, con ingeniería detallada, instalación y puesta en marcha con cumplimiento normativo, para reducir tus costos de energía y tu dependencia de la red eléctrica.",
+          "link": "Ver sistemas fotovoltaicos"
+        },
+        "thermal": {
+          "title": "Sistemas solares térmicos",
+          "text": "Instalamos un calentador solar con colectores y tanques dimensionados al consumo de agua caliente. También hacemos la climatización de piscinas y jacuzzis con energía solar, para disfrutarlos todo el año sin gastar en gas o electricidad.",
+          "link": "Ver sistemas solares térmicos"
+        },
+        "maintenance": {
+          "title": "Mantenimiento",
+          "text": "Hacemos mantenimiento preventivo y correctivo de sistemas fotovoltaicos y solares térmicos: revisión del cableado, las conexiones y el inversor, mediciones eléctricas y monitoreo del rendimiento.",
+          "link": "Ver mantenimiento"
+        },
+        "procedures": {
+          "title": "Trámites y conexión",
+          "text": "Gestionamos los trámites de conexión ante el operador de red, el estudio de conexión simplificada (AGPE y GD) y los beneficios tributarios: deducción especial de renta, exclusión de IVA, exención de aranceles y depreciación acelerada.",
+          "link": "Ver trámites y conexión"
+        },
+        "ev": {
+          "title": "Carga de vehículos eléctricos",
+          "text": "Instalamos puntos de carga para vehículos eléctricos en casas, edificios, empresas y parqueaderos, con protecciones eléctricas y puesta en marcha. Los podemos alimentar con tu propio sistema solar.",
+          "link": "Ver carga de vehículos eléctricos"
+        }
+      }
+    },
+    "process": {
+      "chip": "Proceso",
+      "title-before": "Así trabajamos, de la ",
+      "title-accent": "ingeniería",
+      "title-after": " al mantenimiento",
+      "intro": "Acompañamos tu proyecto de principio a fin, desde el análisis de tus necesidades energéticas hasta el mantenimiento continuo de tu sistema solar.",
+      "steps": [
+        {
+          "title": "Ingeniería",
+          "text": "Analizamos tus necesidades energéticas, los niveles de tensión y la infraestructura eléctrica existente."
+        },
+        {
+          "title": "Trámites",
+          "text": "Gestionamos la disponibilidad con el operador de red y los beneficios tributarios."
+        },
+        {
+          "title": "Instalación",
+          "text": "Montamos y ponemos en marcha tu sistema solar de forma segura."
+        },
+        {
+          "title": "Monitoreo",
+          "text": "Supervisamos el rendimiento y la generación de energía en tiempo real desde nuestra aplicación móvil."
+        },
+        {
+          "title": "Mantenimiento",
+          "text": "Brindamos mantenimiento preventivo y correctivo continuo."
+        }
+      ],
+      "link": "Ver cómo funciona un sistema solar"
+    },
     "closing": {
       "chip": "Sigue explorando",
       "title-before": "Conoce más de ",
@@ -139,7 +203,9 @@
         "Instalación y puesta en marcha con cumplimiento normativo"
       ],
       "closing": "Reduce costos energéticos y dependencia de la red eléctrica.",
-      "message": "Hola Soltherra, quiero información sobre sistemas solares fotovoltaicos."
+      "message": "Hola Soltherra, quiero información sobre sistemas solares fotovoltaicos.",
+      "audience": "Es para hogares, empresas e instituciones que quieren reducir su factura de energía y depender menos de la red eléctrica.",
+      "process": "Empezamos con la ingeniería detallada, seguimos con el estudio de conexión simplificada (AGPE y GD) y los trámites ante el operador de red, y terminamos con la instalación y la puesta en marcha. Después puedes ver la generación de tu sistema en tiempo real desde nuestra aplicación móvil."
     },
     "thermal": {
       "chip": "Térmico",
@@ -151,7 +217,9 @@
         "Climatización de ambientes con energía solar térmica"
       ],
       "closing": "Ahorro energético sostenible con confort térmico continuo.",
-      "message": "Hola Soltherra, quiero información sobre sistemas solares térmicos."
+      "message": "Hola Soltherra, quiero información sobre sistemas solares térmicos.",
+      "audience": "Es para hogares, empresas e instituciones que consumen agua caliente y quieren ahorrar energía con un calentador solar.",
+      "process": "Dimensionamos los colectores y los tanques según tu consumo de agua caliente, instalamos el sistema y lo ponemos en marcha. Más adelante lo cuidamos con mantenimiento preventivo y correctivo."
     },
     "pool": {
       "chip": "Climatización de piscinas y jacuzzis",
@@ -164,7 +232,9 @@
         "Agua más tibia durante todo el año, sin gas y con un consumo eléctrico mínimo (solo la bomba)"
       ],
       "closing": "Disfruta tu piscina y tu jacuzzi todo el año con energía limpia.",
-      "message": "Hola Soltherra, quiero información sobre climatización de piscinas y jacuzzis con energía solar."
+      "message": "Hola Soltherra, quiero información sobre climatización de piscinas y jacuzzis con energía solar.",
+      "audience": "Es para quien tiene una piscina o un jacuzzi y quiere calentarlos con el sol en lugar de gas o electricidad.",
+      "process": "Diseñamos el sistema según el tamaño y el uso de la piscina, instalamos los colectores solares térmicos y el equipo de bombeo, y lo dejamos funcionando."
     },
     "ev": {
       "chip": "Carga de vehículos eléctricos",
@@ -177,7 +247,9 @@
         "Protecciones eléctricas, puesta en marcha y cumplimiento normativo"
       ],
       "closing": "Carga tu vehículo con el sol y gasta menos en cada recorrido.",
-      "message": "Hola Soltherra, quiero información sobre puntos de carga para vehículos eléctricos."
+      "message": "Hola Soltherra, quiero información sobre puntos de carga para vehículos eléctricos.",
+      "audience": "Es para quien necesita cargar vehículos eléctricos en una casa, un edificio, una empresa o un parqueadero.",
+      "process": "Diseñamos el punto de carga, lo instalamos con sus protecciones eléctricas y lo ponemos en marcha cumpliendo la normativa. Si tienes un sistema solar, podemos alimentar la carga con él."
     },
     "maintenance": {
       "chip": "Mantenimiento",
@@ -190,7 +262,9 @@
         "Mediciones eléctricas y monitoreo del rendimiento"
       ],
       "closing": "Un sistema bien cuidado rinde más y dura más.",
-      "message": "Hola Soltherra, quiero información sobre mantenimiento de mi sistema solar."
+      "message": "Hola Soltherra, quiero información sobre mantenimiento de mi sistema solar.",
+      "audience": "Es para quienes ya tienen un sistema fotovoltaico o solar térmico y quieren que siga rindiendo bien.",
+      "process": "Revisamos el cableado, las conexiones y el inversor, hacemos mediciones eléctricas de control y monitoreamos el rendimiento. Si aparece una falla, la corregimos."
     },
     "procedures": {
       "chip": "Trámites y beneficios",
@@ -203,7 +277,15 @@
         "Depreciación acelerada de los activos del sistema"
       ],
       "closing": "Menos impuestos y una inversión que se paga más rápido.",
-      "message": "Hola Soltherra, quiero información sobre trámites y beneficios tributarios."
+      "message": "Hola Soltherra, quiero información sobre trámites y beneficios tributarios.",
+      "audience": "Es para quien va a invertir en energía solar y quiere acceder a los incentivos tributarios que le corresponden, sin hacer los trámites por su cuenta.",
+      "process": "Gestionamos la disponibilidad con el operador de red y te acompañamos ante las entidades para que tu proyecto acceda a los beneficios tributarios."
+    },
+    "expert": {
+      "title": "¿Quieres cotizar alguno de estos servicios?",
+      "text": "Cuéntanos qué necesitas y un experto de Soltherra te orienta.",
+      "button": "Hablar con un experto",
+      "message": "Hola Soltherra, vi la sección de servicios de su página y quiero hablar con un experto para que me asesoren."
     }
   },
   "how-it-works": {
@@ -310,6 +392,7 @@
     "chip": "Obras reales",
     "title-before": "Nuestros proyectos solares en ",
     "title-accent": "Cali",
+    "subtitle": "Elige el tipo de instalación y mira las obras realizadas por Soltherra.",
     "tablist-label": "Tipo de trabajo",
     "categories": {
       "fotovoltaico": "Fotovoltaico",
@@ -341,7 +424,13 @@
       "button": "Pedir información",
       "message": "Hola Soltherra, vi sus trabajos en la página y quiero más información sobre el servicio. ¿Me puede asesorar un experto?"
     },
-    "gallery-title": "Obras por tipo de sistema"
+    "gallery-title": "Obras por tipo de sistema",
+    "catalog": {
+      "title": "Obras por tipo de sistema",
+      "intro": "Estas son obras reales de nuestro equipo, agrupadas por tipo de sistema: fotovoltaico, térmico, climatización de piscinas y jacuzzis, mantenimiento y medición, y carga de vehículos eléctricos. Cada ficha describe lo que se ve en la foto.",
+      "coverage-title": "Sede en Cali",
+      "coverage-text": "Trabajamos en todo Colombia."
+    }
   },
   "contact": {
     "chip": "Contacto",
@@ -375,7 +464,8 @@
       "submit": "Enviar por WhatsApp",
       "note": "Esta página no guarda tus datos: se abrirá WhatsApp con tu mensaje listo para enviar."
     },
-    "whatsapp": "Hola Soltherra, soy {{name}}. Me interesa: {{service}}."
+    "whatsapp": "Hola Soltherra, soy {{name}}. Me interesa: {{service}}.",
+    "next": "Al enviar el formulario se abre WhatsApp con tu mensaje listo. Un experto de Soltherra te responde por ahí, resuelve tus dudas y coordina contigo la visita técnica. Con esa información preparamos tu cotización. Si prefieres, también puedes llamarnos o escribirnos por correo."
   },
   "terms": {
     "title": "Términos y condiciones",

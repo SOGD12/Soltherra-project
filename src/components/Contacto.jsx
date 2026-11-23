@@ -84,6 +84,7 @@ export default function Contacto() {
           </h1>
           <div className="contacto__rejilla">
             <div className="contacto__datos">
+              <p className="contacto__siguiente">{t('contact.next')}</p>
               <dl>
                 <div>
                   <dt>

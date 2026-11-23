@@ -90,6 +90,70 @@
         "ev": "Electric vehicle charging"
       }
     },
+    "overview": {
+      "chip": "What we do",
+      "title-before": "Solar services in ",
+      "title-accent": "Cali",
+      "title-after": "",
+      "intro": "Soltherra designs, installs and maintains solar panels and solar water heaters for homes, businesses and institutions in Cali and across Colombia. These are our services; each one is detailed on the services page.",
+      "items": {
+        "photovoltaic": {
+          "title": "Photovoltaic systems",
+          "text": "We design and install photovoltaic solar panels, with detailed engineering, installation and commissioning in regulatory compliance, to reduce your energy costs and your dependence on the power grid.",
+          "link": "See photovoltaic systems"
+        },
+        "thermal": {
+          "title": "Solar thermal systems",
+          "text": "We install a solar water heater with collectors and tanks sized to your hot water consumption. We also heat pools and jacuzzis with solar energy, so you can enjoy them all year without spending on gas or electricity.",
+          "link": "See solar thermal systems"
+        },
+        "maintenance": {
+          "title": "Maintenance",
+          "text": "We carry out preventive and corrective maintenance of photovoltaic and solar thermal systems: checking the wiring, connections and inverter, electrical measurements and performance monitoring.",
+          "link": "See maintenance"
+        },
+        "procedures": {
+          "title": "Procedures and grid connection",
+          "text": "We handle the connection procedures with the grid operator, the simplified connection study (AGPE and GD) and tax benefits: special income tax deduction, VAT exclusion, tariff exemption and accelerated depreciation.",
+          "link": "See procedures and grid connection"
+        },
+        "ev": {
+          "title": "Electric vehicle charging",
+          "text": "We install electric vehicle charging points in houses, buildings, businesses and parking lots, with electrical protections and commissioning. We can power them with your own solar system.",
+          "link": "See electric vehicle charging"
+        }
+      }
+    },
+    "process": {
+      "chip": "Process",
+      "title-before": "How we work, from ",
+      "title-accent": "engineering",
+      "title-after": " to maintenance",
+      "intro": "We support your project from start to finish, from the analysis of your energy needs to the ongoing maintenance of your solar system.",
+      "steps": [
+        {
+          "title": "Engineering",
+          "text": "We analyze your energy needs, voltage levels and the existing electrical infrastructure."
+        },
+        {
+          "title": "Procedures",
+          "text": "We handle availability with the grid operator and the tax benefits."
+        },
+        {
+          "title": "Installation",
+          "text": "We mount and commission your solar system safely."
+        },
+        {
+          "title": "Monitoring",
+          "text": "We track your system's performance and energy generation in real time through our mobile app."
+        },
+        {
+          "title": "Maintenance",
+          "text": "We provide continuous preventive and corrective maintenance."
+        }
+      ],
+      "link": "See how a solar system works"
+    },
     "closing": {
       "chip": "Keep exploring",
       "title-before": "Learn more about ",
@@ -139,7 +203,9 @@
         "Installation and commissioning in regulatory compliance"
       ],
       "closing": "Reduce energy costs and dependence on the power grid.",
-      "message": "Hello Soltherra, I would like information about photovoltaic solar systems."
+      "message": "Hello Soltherra, I would like information about photovoltaic solar systems.",
+      "audience": "It is for homes, businesses and institutions that want to lower their energy bill and depend less on the power grid.",
+      "process": "We start with detailed engineering, continue with the simplified connection study (AGPE and GD) and the procedures with the grid operator, and finish with installation and commissioning. Afterwards you can see your system's generation in real time from our mobile app."
     },
     "thermal": {
       "chip": "Thermal",
@@ -151,7 +217,9 @@
         "Space heating with solar thermal energy"
       ],
       "closing": "Sustainable energy savings with continuous thermal comfort.",
-      "message": "Hello Soltherra, I would like information about solar thermal systems."
+      "message": "Hello Soltherra, I would like information about solar thermal systems.",
+      "audience": "It is for homes, businesses and institutions that use hot water and want to save energy with a solar water heater.",
+      "process": "We size the collectors and tanks to your hot water consumption, install the system and commission it. Later we look after it with preventive and corrective maintenance."
     },
     "pool": {
       "chip": "Pool and jacuzzi heating",
@@ -164,7 +232,9 @@
         "Warmer water all year round, without gas and with minimal electricity use (just the pump)"
       ],
       "closing": "Enjoy your pool and your jacuzzi all year round with clean energy.",
-      "message": "Hello Soltherra, I would like information about pool and jacuzzi heating with solar energy."
+      "message": "Hello Soltherra, I would like information about pool and jacuzzi heating with solar energy.",
+      "audience": "It is for anyone with a pool or a jacuzzi who wants to heat it with the sun instead of gas or electricity.",
+      "process": "We design the system according to the size and use of the pool, install the solar thermal collectors and the pumping equipment, and leave it up and running."
     },
     "ev": {
       "chip": "Electric vehicle charging",
@@ -177,7 +247,9 @@
         "Electrical protections, commissioning and regulatory compliance"
       ],
       "closing": "Charge your vehicle with the sun and spend less on every trip.",
-      "message": "Hello Soltherra, I would like information about charging points for electric vehicles."
+      "message": "Hello Soltherra, I would like information about charging points for electric vehicles.",
+      "audience": "It is for anyone who needs to charge electric vehicles at a house, a building, a business or a parking lot.",
+      "process": "We design the charging point, install it with its electrical protections and commission it in regulatory compliance. If you have a solar system, we can power the charging with it."
     },
     "maintenance": {
       "chip": "Maintenance",
@@ -190,7 +262,9 @@
         "Electrical measurements and performance monitoring"
       ],
       "closing": "A well-maintained system performs better and lasts longer.",
-      "message": "Hello Soltherra, I would like information about maintenance for my solar system."
+      "message": "Hello Soltherra, I would like information about maintenance for my solar system.",
+      "audience": "It is for those who already have a photovoltaic or solar thermal system and want it to keep performing well.",
+      "process": "We check the wiring, connections and inverter, take control electrical measurements and monitor performance. If a fault appears, we correct it."
     },
     "procedures": {
       "chip": "Procedures and benefits",
@@ -203,7 +277,15 @@
         "Accelerated depreciation of the system's assets"
       ],
       "closing": "Fewer taxes and an investment that pays for itself faster.",
-      "message": "Hello Soltherra, I would like information about procedures and tax benefits."
+      "message": "Hello Soltherra, I would like information about procedures and tax benefits.",
+      "audience": "It is for anyone about to invest in solar energy who wants to access the tax incentives they are entitled to, without handling the paperwork alone.",
+      "process": "We handle availability with the grid operator and support you before the authorities so your project can access the tax benefits."
+    },
+    "expert": {
+      "title": "Want a quote for any of these services?",
+      "text": "Tell us what you need and a Soltherra expert will guide you.",
+      "button": "Talk to an expert",
+      "message": "Hello Soltherra, I saw the services section of your website and I would like to talk to an expert for advice."
     }
   },
   "how-it-works": {
@@ -310,6 +392,7 @@
     "chip": "Real projects",
     "title-before": "Our solar projects in ",
     "title-accent": "Cali",
+    "subtitle": "Choose the type of installation and see the projects carried out by Soltherra.",
     "tablist-label": "Type of project",
     "categories": {
       "fotovoltaico": "Photovoltaic",
@@ -342,22 +425,6 @@
       "message": "Hello Soltherra, I saw your projects on the website and I would like more information about the service. Can an expert advise me?"
     },
     "items": {
-      "42": {
-        "title": "Huawei inverter with DC panel",
-        "alt": "Huawei solar inverter on a white brick wall with DC panel and labeled metal conduit"
-      },
-      "44": {
-        "title": "Labeled Huawei inverter",
-        "alt": "Huawei solar inverter with electrical hazard signage and DC protection panel under the unit"
-      },
-      "45": {
-        "title": "Inverter with single-line diagram",
-        "alt": "Huawei solar inverter with conduits and the photovoltaic system's single-line diagram attached to the wall"
-      },
-      "47": {
-        "title": "Inverter, battery and charger",
-        "alt": "Solar inverter and lithium battery installed on a white brick wall with a protection panel and an electric vehicle charger"
-      },
       "5": {
         "title": "Collectors on terrace with lake view",
         "alt": "Solar collectors on a terrace with a view of a lake"
@@ -377,10 +444,6 @@
       "12": {
         "title": "Inverter and protections",
         "alt": "Solar inverter with safety signage and electrical protections"
-      },
-      "41": {
-        "title": "Measurement and control panel",
-        "alt": "Transparent electrical panel with energy meter, timer and protections, with the Soltherra label, installed outdoors"
       },
       "13": {
         "title": "Measurement with multimeter",
@@ -485,9 +548,35 @@
       "40": {
         "title": "Charger with protection panel",
         "alt": "Charging point with protection panel and electrical hazard sign next to an electric car"
+      },
+      "41": {
+        "title": "Measurement and control panel",
+        "alt": "Transparent electrical panel with energy meter, timer and protections, with the Soltherra label, installed outdoors"
+      },
+      "42": {
+        "title": "Huawei inverter with DC panel",
+        "alt": "Huawei solar inverter on a white brick wall with DC panel and labeled metal conduit"
+      },
+      "44": {
+        "title": "Labeled Huawei inverter",
+        "alt": "Huawei solar inverter with electrical hazard signage and DC protection panel under the unit"
+      },
+      "45": {
+        "title": "Inverter with single-line diagram",
+        "alt": "Huawei solar inverter with conduits and the photovoltaic system's single-line diagram attached to the wall"
+      },
+      "47": {
+        "title": "Inverter, battery and charger",
+        "alt": "Solar inverter and lithium battery installed on a white brick wall with a protection panel and an electric vehicle charger"
       }
     },
-    "gallery-title": "Projects by system type"
+    "gallery-title": "Projects by system type",
+    "catalog": {
+      "title": "Projects by system type",
+      "intro": "These are real projects by our team, grouped by system type: photovoltaic, solar thermal, pool and jacuzzi heating, maintenance and measurement, and electric vehicle charging. Each card describes what the photo shows.",
+      "coverage-title": "Based in Cali",
+      "coverage-text": "We work across Colombia."
+    }
   },
   "contact": {
     "chip": "Contact",
@@ -521,7 +610,8 @@
       "submit": "Send via WhatsApp",
       "note": "This page does not store your data: WhatsApp will open with your message ready to send."
     },
-    "whatsapp": "Hello Soltherra, I am {{name}}. I am interested in: {{service}}."
+    "whatsapp": "Hello Soltherra, I am {{name}}. I am interested in: {{service}}.",
+    "next": "When you send the form, WhatsApp opens with your message ready. A Soltherra expert answers you there, resolves your questions and arranges the technical visit with you. With that information we prepare your quote. If you prefer, you can also call us or write to us by email."
   },
   "terms": {
     "title": "Terms and conditions",
