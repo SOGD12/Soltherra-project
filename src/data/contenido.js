@@ -10,6 +10,13 @@ export const MAPA =
   'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248.93033764012515!2d-76.5238692265609!3d3.3781739830128097!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e30a11313ec31c5%3A0x2c183a56456f74e5!2sCl.%2028%20%2386-70%2C%20Comuna%2017%2C%20Cali%2C%20Valle%20del%20Cauca!5e0!3m2!1ses-419!2sco!4v1770853641815!5m2!1ses-419!2sco'
 /** Mapa en el idioma elegido: el parámetro 1s<idioma> del embed cambia los textos de la interfaz de Google Maps. */
 export const mapa = (idioma) => (idioma === 'en' ? MAPA.replaceAll('1ses-419', '1sen') : MAPA)
+/** Ficha de Google Business Profile (botón Compartir): enlace del mapa, reseñas y JSON-LD. */
+export const FICHA_GOOGLE = 'https://share.google/qu8FBId5aeG1J3Ehg'
+/** Horario para el JSON-LD (el texto visible está en global.json, "hours"). Domingo cerrado. */
+export const HORARIO = [
+  { dias: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], abre: '07:00', cierra: '17:00' },
+  { dias: ['Saturday'], abre: '08:00', cierra: '16:00' },
+]
 export const INSTAGRAM = 'https://www.instagram.com/soltherra_energiasostenible/'
 export const FACEBOOK = 'https://www.facebook.com/profile.php?id=61587216064854'
 /** Arma el mensaje de WhatsApp del formulario: solo usa lo que la persona escribió (ISO/IEC 27701, minimización de datos).
@@ -30,6 +37,14 @@ export const nav = [
   ['how-it-works', '/como-funciona'],
   ['works', '/trabajos'],
   ['contact', '/contacto'],
+]
+
+// Páginas por tema (pie y enlaces desde /servicios): [clave en landing.*, ruta]
+export const guias = [
+  ['calentadores', '/calentadores-solares-cali'],
+  ['piscinas', '/climatizacion-piscinas-energia-solar'],
+  ['mantenimiento', '/mantenimiento-paneles-solares'],
+  ['cargadores', '/cargadores-vehiculos-electricos'],
 ]
 
 // Iconos de engineering.items (mismo orden)

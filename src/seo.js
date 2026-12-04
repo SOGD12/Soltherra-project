@@ -2,8 +2,8 @@
 // (vite.config.js) y el cambio de página en el navegador (aplicarSeo).
 import es from './languages/es/global.json' with { type: 'json' }
 import en from './languages/en/global.json' with { type: 'json' }
-import { TEL, TEL2, CORREO, INSTAGRAM, FACEBOOK } from './data/contenido.js'
-import { HREFLANG, LOCALE_OG, PAGINAS, rutaDe, versiones } from './rutas.js'
+import { TEL, TEL2, CORREO, INSTAGRAM, FACEBOOK, FICHA_GOOGLE, HORARIO, WA } from './data/contenido.js'
+import { HREFLANG, LOCALE_OG, PAGINAS, PAGINAS_TEMA, rutaDe, versiones } from './rutas.js'
 
 export const DOMINIO_POR_DEFECTO = 'https://soltherra.co'
 
@@ -60,9 +60,9 @@ export function aplicarSeo(pagina, idioma) {
 // Datos estructurados. El de la empresa (LocalBusiness + WebSite) va en todas las páginas y el de cada página
 // (WebPage, migas, servicios) se suma a él. FAQPage sale de las mismas preguntas visibles en la guía (guide.<página>.faq).
 
-// Páginas que muestran la guía (texto + preguntas frecuentes, Guia.jsx). Vacía mientras el cliente revisa los textos;
-// para activarla en una página, añade su nombre aquí (ej. 'inicio'): aparece la sección y su JSON-LD FAQPage.
-export const GUIAS_ACTIVAS = []
+// Páginas que muestran la guía (texto + preguntas frecuentes, Guia.jsx). Para activarla en otra, añade su nombre aquí
+// (ej. 'inicio') tras revisar guide.<página>. Las páginas por tema (PAGINAS_TEMA) traen sus textos en landing.<clave>.
+export const GUIAS_ACTIVAS = ['servicios']
 const SIN_ENLACES = (texto) => texto.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
 
 // Soltherra tiene sede en Cali pero instala en todo el país: la zona de servicio es Colombia, en la empresa y en cada servicio.
@@ -83,9 +83,6 @@ const EMPRESA = {
     alternos: ['Soltherra S.A.S.', 'Soltherra Solar Energy'],
   },
 }
-
-// Enlace a la ficha de Google Maps: el segundo número del identificador del mapa (contenido.js, MAPA) en decimal.
-const HAS_MAP = `https://www.google.com/maps?cid=${BigInt('0x2c183a56456f74e5')}`
 
 /** Empresa y sitio web (@graph) para todas las páginas de un idioma. `base` es el dominio sin barra final. */
 export function datosEmpresa(base, idioma = 'es') {
@@ -113,10 +110,11 @@ export function datosEmpresa(base, idioma = 'es') {
           addressCountry: 'CO',
         },
         geo: { '@type': 'GeoCoordinates', latitude: 3.37817, longitude: -76.52387 },
-        hasMap: HAS_MAP,
+        hasMap: FICHA_GOOGLE,
+        openingHoursSpecification: HORARIO.map(({ dias, abre, cierra }) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: dias, opens: abre, closes: cierra })),
         areaServed: AREA_SERVIDA,
         contactPoint: [
-          { '@type': 'ContactPoint', telephone: e164(TEL), contactType: 'sales', availableLanguage: ['es', 'en'] },
+          { '@type': 'ContactPoint', telephone: e164(TEL), url: WA, contactType: 'sales', availableLanguage: ['es', 'en'] },
           { '@type': 'ContactPoint', telephone: e164(TEL2), contactType: 'customer service', availableLanguage: 'es' },
         ],
         knowsAbout: sabe,
@@ -154,6 +152,7 @@ const CLAVE_MIGA = {
   contacto: 'menu.contact',
   privacidad: 'footer.privacy',
   terminos: 'footer.terms',
+  ...Object.fromEntries(PAGINAS_TEMA.map((p) => [p, `landing.${p}.menu`])),
 }
 const texto = (idioma, clave) => clave.split('.').reduce((o, k) => o[k], TEXTOS[idioma])
 
@@ -207,7 +206,21 @@ export function datosEstructurados(pagina, base, idioma = 'es') {
     })
   }
 
-  const faq = GUIAS_ACTIVAS.includes(pagina) ? textos.guide?.[pagina]?.faq : null
+  const esTema = PAGINAS_TEMA.includes(pagina)
+  if (esTema) {
+    datos.push({
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      '@id': `${urlPagina}#servicio`,
+      name: textos.landing[pagina].menu,
+      description: descripcion,
+      provider: empresa,
+      areaServed: AREA_SERVIDA,
+      url: urlPagina,
+    })
+  }
+
+  const faq = esTema ? textos.landing[pagina].faq : GUIAS_ACTIVAS.includes(pagina) ? textos.guide?.[pagina]?.faq : null
   if (faq?.length) {
     datos.push({
       '@context': 'https://schema.org',

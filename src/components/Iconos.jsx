@@ -1,6 +1,7 @@
 import call from '@material-symbols/svg-400/outlined/call.svg?raw'
 import mail from '@material-symbols/svg-400/outlined/mail.svg?raw'
 import location_on from '@material-symbols/svg-400/outlined/location_on.svg?raw'
+import schedule from '@material-symbols/svg-400/outlined/schedule.svg?raw'
 import solar_power from '@material-symbols/svg-400/outlined/solar_power.svg?raw'
 import thermostat from '@material-symbols/svg-400/outlined/thermostat.svg?raw'
 import water_drop from '@material-symbols/svg-400/outlined/water_drop.svg?raw'
@@ -39,6 +40,7 @@ const iconos = {
   call,
   mail,
   location_on,
+  schedule,
   solar_power,
   thermostat,
   water_drop,

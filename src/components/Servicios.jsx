@@ -1,6 +1,8 @@
 import { useTranslation } from 'react-i18next'
 import { Icono } from './Iconos.jsx'
 import { BotonWA, Chip, LlamadaExperto } from './Comunes.jsx'
+import useEnlace from '../hooks/useEnlace.js'
+import { guias } from '../data/contenido.js'
 import fotosServicio from '../data/imagenes/servicios.json'
 
 function Lista({ items }) {
@@ -18,8 +20,9 @@ function Lista({ items }) {
 
 // `clave` es la sección de global.json (services.<clave>) con chip, title, text, list, closing y message.
 // `fotos` es la clave de servicios.json y de images.services.* (alt de cada foto).
-function Servicio({ id, clave, inversa, panoramica, icono, fotos }) {
+function Servicio({ id, clave, inversa, panoramica, icono, fotos, tema }) {
   const { t } = useTranslation('global')
+  const enlace = useEnlace()
   const imagenes = fotosServicio[fotos]
   // Español: alt del JSON de la foto; inglés: images.services.<fotos>.<posición> en global.json
   const alt = (k) => t(`images.services.${fotos}.${k}`, { defaultValue: imagenes[k].alt })
@@ -45,6 +48,13 @@ function Servicio({ id, clave, inversa, panoramica, icono, fotos }) {
           <Lista items={t(`services.${clave}.list`, { returnObjects: true })} />
           <p className="servicio__cierre">{t(`services.${clave}.closing`)}</p>
           <BotonWA texto={t('whatsapp.expert')} mensaje={t(`services.${clave}.message`)} />
+          {tema && (
+            <p>
+              <a className="enlace" href={enlace(guias.find(([c]) => c === tema)[1])}>
+                {t(`landing.${tema}.more`)} <Icono nombre="arrow_forward" />
+              </a>
+            </p>
+          )}
         </div>
       </div>
     </section>
@@ -64,10 +74,10 @@ export default function Servicios() {
         </div>
       </section>
       <Servicio id="fotovoltaico" clave="photovoltaic" icono="solar_power" fotos="fotovoltaico" />
-      <Servicio id="termico" clave="thermal" inversa icono="thermostat" fotos="termico" />
-      <Servicio id="piscina" clave="pool" panoramica icono="pool" fotos="piscina" />
-      <Servicio id="carga-ev" clave="ev" inversa icono="ev_station" fotos="carga-ev" />
-      <Servicio id="mantenimiento" clave="maintenance" icono="build" fotos="mantenimiento" />
+      <Servicio id="termico" clave="thermal" inversa icono="thermostat" fotos="termico" tema="calentadores" />
+      <Servicio id="piscina" clave="pool" panoramica icono="pool" fotos="piscina" tema="piscinas" />
+      <Servicio id="carga-ev" clave="ev" inversa icono="ev_station" fotos="carga-ev" tema="cargadores" />
+      <Servicio id="mantenimiento" clave="maintenance" icono="build" fotos="mantenimiento" tema="mantenimiento" />
       <Servicio id="tramites" clave="procedures" inversa icono="receipt_long" fotos="tramites" />
       <LlamadaExperto clave="services.expert" />
     </>

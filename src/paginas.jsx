@@ -19,6 +19,8 @@ import Terms from './components/Terms.jsx'
 import NoEncontrada from './components/NoEncontrada.jsx'
 import { LlamadaExperto } from './components/Comunes.jsx'
 import Guia from './components/Guia.jsx'
+import PaginaTema from './components/PaginaTema.jsx'
+import { PAGINAS_TEMA } from './rutas.js'
 
 // Cada página trae sus estilos desde src/styles/<página>.css; lo que se comparte está en src/styles/base.css (ver main.jsx).
 import './styles/inicio.css'
@@ -27,6 +29,7 @@ import './styles/como-funciona.css'
 import './styles/trabajos.css'
 import './styles/contacto.css'
 import './styles/privacidad.css'
+import './styles/tema.css'
 import './styles/plegables.css' // al final: ajustes para plegables y doble pantalla
 
 // Qué secciones forman cada página. Para añadir una página: una entrada aquí, otra en seo.js y su nombre en ruta.js.
@@ -75,6 +78,7 @@ export const CONTENIDO_DE_PAGINA = {
       <Guia pagina="contacto" />
     </>
   ),
+  ...Object.fromEntries(PAGINAS_TEMA.map((p) => [p, () => <PaginaTema clave={p} />])),
   privacidad: () => <Privacidad />,
   terminos: () => <Terms />,
   // Cualquier dirección que no existe (el servidor la entrega con estado 404, ver ruta.js)

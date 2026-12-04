@@ -2,7 +2,8 @@ import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Icono, IconoWhatsApp } from './Iconos.jsx'
 import { Chip } from './Comunes.jsx'
-import { TEL, TEL2, CORREO, DIRECCION, mensajeContacto, wa, mapa } from '../data/contenido.js'
+import { TEL, TEL2, CORREO, DIRECCION, mensajeContacto, wa, mapa, FICHA_GOOGLE } from '../data/contenido.js'
+import Horario from './Horario.jsx'
 import useEnlace from '../hooks/useEnlace.js'
 
 function Formulario() {
@@ -110,6 +111,14 @@ export default function Contacto() {
                   </dt>
                   <dd>{DIRECCION}</dd>
                 </div>
+                <div>
+                  <dt>
+                    <Icono nombre="schedule" /> {t('hours.title')}
+                  </dt>
+                  <dd>
+                    <Horario />
+                  </dd>
+                </div>
               </dl>
               <div className="contacto__mapa">
                 <iframe
@@ -121,11 +130,14 @@ export default function Contacto() {
                 />
                 <a
                   className="enlace"
-                  href="https://www.google.com/maps/search/?api=1&query=Calle+28+%2386-70+Cali+Valle+del+Cauca"
+                  href={FICHA_GOOGLE}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
                   {t('contact.map-link')} <Icono nombre="open_in_new" />
+                </a>
+                <a className="enlace" href={FICHA_GOOGLE} target="_blank" rel="noopener noreferrer">
+                  {t('contact.review-link')} <Icono nombre="open_in_new" />
                 </a>
               </div>
             </div>

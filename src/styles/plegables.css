@@ -166,11 +166,18 @@
     grid-row: 3;
   }
 
-  /* Trabajos: el carrusel muestra 2 tarjetas (ver Trabajos.jsx) y el hueco entre ellas es la bisagra */
-  .carrusel {
-    --gap: var(--bisagra);
+  /* Trabajos: una obra por pantalla y la bisagra entre ellas */
+  .obras {
+    grid-template-columns: 1fr 1fr;
+    column-gap: var(--bisagra);
+  }
+  .obras.obras > .obra:nth-child(n):nth-child(n) {
+    grid-column: auto;
   }
   .trabajos__barra {
+    max-width: calc(var(--pantalla-1) - 2 * var(--gutter));
+  }
+  .grupo__titulo {
     max-width: calc(var(--pantalla-1) - 2 * var(--gutter));
   }
 }

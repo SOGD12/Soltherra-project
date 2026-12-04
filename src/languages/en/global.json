@@ -38,13 +38,14 @@
     "about": "About us",
     "privacy": "Privacy policy",
     "terms": "Terms and conditions",
-    "cookies": "Cookie preferences"
+    "cookies": "Cookie preferences",
+    "guides": "Guides"
   },
   "home": {
     "hero": {
       "chip": "Based in Cali · We install across Colombia",
-      "title-accent": "Solar energy across Colombia",
-      "title-rest": " for your home, business or institution",
+      "title-accent": "Solar panels in Cali",
+      "title-rest": " and solar energy across Colombia",
       "subtitle": "We design and install photovoltaic and solar thermal systems, with regulatory compliance and high-quality engineering.",
       "services": "See services",
       "scroll-down": "Scroll to content"
@@ -401,11 +402,6 @@
       "mantenimiento": "Maintenance and measurement",
       "ev": "Electric vehicle charging"
     },
-    "previous": "Previous project",
-    "next": "Next project",
-    "carousel-label": "carousel",
-    "choose-label": "Choose project",
-    "go-to": "Go to project {{n}}",
     "benefits": {
       "chip": "Benefits",
       "title-before": "Why switch to the ",
@@ -572,8 +568,6 @@
     },
     "gallery-title": "Projects by system type",
     "catalog": {
-      "title": "Projects by system type",
-      "intro": "These are real projects by our team, grouped by system type: photovoltaic, solar thermal, pool and jacuzzi heating, maintenance and measurement, and electric vehicle charging. Each card describes what the photo shows.",
       "coverage-title": "Based in Cali",
       "coverage-text": "We work across Colombia."
     }
@@ -611,7 +605,8 @@
       "note": "This page does not store your data: WhatsApp will open with your message ready to send."
     },
     "whatsapp": "Hello Soltherra, I am {{name}}. I am interested in: {{service}}.",
-    "next": "When you send the form, WhatsApp opens with your message ready. A Soltherra expert answers you there, resolves your questions and arranges the technical visit with you. With that information we prepare your quote. If you prefer, you can also call us or write to us by email."
+    "next": "When you send the form, WhatsApp opens with your message ready. A Soltherra expert answers you there, resolves your questions and arranges the technical visit with you. With that information we prepare your quote. If you prefer, you can also call us or write to us by email.",
+    "review-link": "Read or leave a review on Google"
   },
   "terms": {
     "title": "Terms and conditions",
@@ -704,11 +699,11 @@
       "description": "Terms of use for the Soltherra S.A.S. website: scope of the information, quotes, intellectual property and governing law."
     },
     "inicio": {
-      "title": "Solar panels in Cali and across Colombia | Soltherra",
-      "description": "Soltherra, solar energy company based in Cali, Colombia. We install solar panels, solar water heaters and pool heating across the country."
+      "title": "Solar panels in Cali: installation | Soltherra",
+      "description": "Solar panel installation in Cali for homes, businesses and institutions: engineering, permits, installation and maintenance. Quote on WhatsApp."
     },
     "servicios": {
-      "title": "Solar panel installation in Colombia | Soltherra",
+      "title": "Solar energy services for homes and businesses | Soltherra",
       "description": "We design and install solar panels, solar water heaters, pool heating and EV chargers across Colombia, with permits and maintenance."
     },
     "como-funciona": {
@@ -716,16 +711,32 @@
       "description": "How a solar system turns sunlight into electricity for your home or business, and how we work: engineering, permits, installation and monitoring."
     },
     "trabajos": {
-      "title": "Solar panel installation projects | Soltherra",
+      "title": "Photos of our solar installations | Soltherra",
       "description": "Photos of real Soltherra installations: panels, inverters, batteries, solar thermal collectors and maintenance of solar systems."
     },
     "contacto": {
-      "title": "Get a solar panel quote in Colombia | Soltherra",
+      "title": "Contact, opening hours and quote in Cali | Soltherra",
       "description": "Message us on WhatsApp at +57 313 813 0046 and an expert will reply to your solar project, or visit our office at Calle 28 N.º 86-70, Cali."
     },
     "privacidad": {
       "title": "Privacy policy and personal data | Soltherra",
       "description": "How Soltherra S.A.S. handles the data you leave in the contact form: what is used, for what, where it ends up and how to exercise your rights."
+    },
+    "calentadores": {
+      "title": "Solar water heaters in Cali: installation | Soltherra",
+      "description": "Solar water heaters in Cali for homes, buildings and businesses: sizing, installation and maintenance. Ask for a quote on WhatsApp."
+    },
+    "piscinas": {
+      "title": "Solar pool heating in Colombia | Soltherra",
+      "description": "Solar heating for pools and jacuzzis: design, collectors, pumping, installation and maintenance. Company based in Cali, Colombia."
+    },
+    "mantenimiento": {
+      "title": "Solar panel maintenance in Cali | Soltherra",
+      "description": "Preventive and corrective maintenance of solar panels, inverters, batteries and solar water heaters. Based in Cali, Colombia."
+    },
+    "cargadores": {
+      "title": "EV charger installation in Cali | Soltherra",
+      "description": "Installation of electric car charging points in homes, buildings, businesses and car parks, with protections. Get a quote in Cali."
     }
   },
   "images": {
@@ -834,6 +845,10 @@
         {
           "q": "How do I request a quote?",
           "a": "Message us on WhatsApp or use the form to request a [quote for your solar system](/contacto). With your energy bill we can give you a proposal that fits your consumption."
+        },
+        {
+          "q": "What are your opening hours?",
+          "a": "Monday to Friday 7 a.m. to 5 p.m., Saturday 8 a.m. to 4 p.m. Closed on Sunday."
         }
       ]
     },
@@ -996,10 +1011,321 @@
     }
   },
   "cookies": {
-    "title": "Use of cookies on this website",
-    "text": "At Soltherra S.A.S. we use our own and third-party cookies (Google Analytics) to produce statistical information and improve how the site works and your experience. We do not use advertising cookies. We will only enable measurement cookies if you accept them, and you can change your choice at any time from \"Cookie preferences\" in the footer. We process your data in accordance with Colombian Law 1581 of 2012. Learn more in our",
+    "title": "Analytics cookies",
+    "text": "We use Google Analytics only if you accept, no advertising (Colombian Law 1581 of 2012). More in our",
     "link": "privacy policy",
     "accept": "Accept",
     "reject": "Reject"
+  },
+  "landing": {
+    "calentadores": {
+      "menu": "Solar water heaters in Cali",
+      "more": "More about solar water heaters",
+      "chip": "Solar hot water",
+      "title-before": "Solar water heaters in ",
+      "title-accent": "Cali",
+      "intro": "We design, install and maintain solar water heaters for homes, buildings, businesses and institutions in Cali and across Colombia.",
+      "message": "Hello Soltherra, I would like a quote for a solar water heater.",
+      "guide": {
+        "chip": "How to choose",
+        "title": "What defines your solar water heater",
+        "sections": [
+          {
+            "title": "How much hot water you use",
+            "text": [
+              "Tank size and number of collectors come from real use: how many people, at what times and at how many outlets."
+            ]
+          },
+          {
+            "title": "What we check before quoting",
+            "items": [
+              "Space and orientation of the roof or terrace.",
+              "Available water pressure and pipe runs.",
+              "Whether you need backup for very cloudy days.",
+              "Condition of the existing plumbing."
+            ]
+          },
+          {
+            "title": "What the job includes",
+            "text": [
+              "Sizing of collectors and tank, installation, commissioning and later maintenance."
+            ]
+          }
+        ],
+        "faq-title": "Questions about solar water heaters",
+        "faq": [
+          {
+            "q": "How much does a solar water heater cost in Cali?",
+            "a": "It depends on tank size, collector type and installation. We quote each case."
+          },
+          {
+            "q": "Does it work on cloudy days?",
+            "a": "Yes, with less heat. The tank stores hot water and the design can include a backup."
+          },
+          {
+            "q": "Does it need maintenance?",
+            "a": "Yes. Collectors, tank, pipes and connections should be checked and cleaned."
+          },
+          {
+            "q": "Is it the same as a solar panel?",
+            "a": "No. A water heater produces heat; a photovoltaic panel produces electricity."
+          }
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much does a solar water heater cost in Cali?",
+          "a": "It depends on tank size, collector type and installation. We quote each case."
+        },
+        {
+          "q": "Does it work on cloudy days?",
+          "a": "Yes, with less heat. The tank stores hot water and the design can include a backup."
+        },
+        {
+          "q": "Does it need maintenance?",
+          "a": "Yes. Collectors, tank, pipes and connections should be checked and cleaned."
+        },
+        {
+          "q": "Is it the same as a solar panel?",
+          "a": "No. A water heater produces heat; a photovoltaic panel produces electricity."
+        }
+      ],
+      "cta": {
+        "title": "Want hot water from the sun?",
+        "text": "Tell us how many people you are and where the project is.",
+        "button": "Get a quote",
+        "message": "Hello Soltherra, I would like a quote for a solar water heater."
+      }
+    },
+    "piscinas": {
+      "menu": "Solar pool heating",
+      "more": "More about solar pool heating",
+      "chip": "Pools and jacuzzis",
+      "title-before": "Solar heating for ",
+      "title-accent": "your pool",
+      "intro": "We heat pools and jacuzzis with solar thermal systems, without gas and using only the electricity of the pump. Based in Cali, we install across Colombia.",
+      "message": "Hello Soltherra, I would like a quote for solar pool heating.",
+      "guide": {
+        "chip": "How it works",
+        "title": "What your pool needs to be heated by the sun",
+        "sections": [
+          {
+            "title": "The principle",
+            "text": [
+              "Pool water goes through solar collectors, picks up heat and returns to the pool, driven by a pump."
+            ]
+          },
+          {
+            "title": "What shapes the design",
+            "items": [
+              "Pool or jacuzzi surface and volume.",
+              "Hours of use and target temperature.",
+              "Wind exposure and whether the pool is covered.",
+              "Space for collectors and distance to the pump room."
+            ]
+          },
+          {
+            "title": "What we do",
+            "text": [
+              "We design the system, install collectors and pumping, commission it and maintain it."
+            ]
+          }
+        ],
+        "faq-title": "Questions about heated pools",
+        "faq": [
+          {
+            "q": "How much does solar pool heating cost?",
+            "a": "It depends on pool volume, target temperature and space for collectors."
+          },
+          {
+            "q": "Does it work for a jacuzzi?",
+            "a": "Yes, we design systems for pools and jacuzzis."
+          },
+          {
+            "q": "Does covering the pool help?",
+            "a": "Yes. A cover reduces heat loss, especially at night and with wind."
+          },
+          {
+            "q": "Can I keep my current pump?",
+            "a": "It depends on its capacity and condition. We check it on the technical visit."
+          }
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much does solar pool heating cost?",
+          "a": "It depends on pool volume, target temperature and space for collectors."
+        },
+        {
+          "q": "Does it work for a jacuzzi?",
+          "a": "Yes, we design systems for pools and jacuzzis."
+        },
+        {
+          "q": "Does covering the pool help?",
+          "a": "Yes. A cover reduces heat loss, especially at night and with wind."
+        },
+        {
+          "q": "Can I keep my current pump?",
+          "a": "It depends on its capacity and condition. We check it on the technical visit."
+        }
+      ],
+      "cta": {
+        "title": "Want a warmer pool?",
+        "text": "Send us the measurements and the city.",
+        "button": "Quote my pool",
+        "message": "Hello Soltherra, I would like a quote for solar pool heating."
+      }
+    },
+    "mantenimiento": {
+      "menu": "Solar panel maintenance",
+      "more": "More about maintenance",
+      "chip": "Maintenance",
+      "title-before": "Maintenance for panels and ",
+      "title-accent": "solar systems",
+      "intro": "Preventive and corrective maintenance for photovoltaic and solar thermal systems.",
+      "message": "Hello Soltherra, I would like a quote to maintain my solar system.",
+      "guide": {
+        "chip": "What we check",
+        "title": "What maintenance involves",
+        "sections": [
+          {
+            "title": "Photovoltaic systems",
+            "items": [
+              "Electrical control measurements.",
+              "Cabling, connections and protections.",
+              "Inverter and battery bank.",
+              "Performance monitoring."
+            ]
+          },
+          {
+            "title": "Thermal systems",
+            "items": [
+              "Collectors and tank.",
+              "Pipes, connections and sediment.",
+              "Pool pumping equipment."
+            ]
+          },
+          {
+            "title": "Signs it is time",
+            "text": [
+              "Your bill rises, the app shows lower generation, the inverter raises alerts or water no longer heats as before."
+            ]
+          }
+        ],
+        "faq-title": "Questions about maintenance",
+        "faq": [
+          {
+            "q": "How often?",
+            "a": "It depends on location, dust, vegetation and system type. We propose a frequency after the first visit."
+          },
+          {
+            "q": "Do you service systems installed by others?",
+            "a": "Tell us what equipment you have and we will assess it."
+          },
+          {
+            "q": "Do you fix faults?",
+            "a": "Yes, both preventive and corrective maintenance."
+          }
+        ]
+      },
+      "faq": [
+        {
+          "q": "How often?",
+          "a": "It depends on location, dust, vegetation and system type. We propose a frequency after the first visit."
+        },
+        {
+          "q": "Do you service systems installed by others?",
+          "a": "Tell us what equipment you have and we will assess it."
+        },
+        {
+          "q": "Do you fix faults?",
+          "a": "Yes, both preventive and corrective maintenance."
+        }
+      ],
+      "cta": {
+        "title": "Is your system producing less?",
+        "text": "Message us and we will schedule a check.",
+        "button": "Request maintenance",
+        "message": "Hello Soltherra, I would like a quote to maintain my solar system."
+      }
+    },
+    "cargadores": {
+      "menu": "EV chargers",
+      "more": "More about EV chargers",
+      "chip": "Electric mobility",
+      "title-before": "Chargers for ",
+      "title-accent": "electric vehicles",
+      "intro": "We install charging points in homes, buildings, businesses and car parks, with electrical protections and commissioning. They can also run on your solar system.",
+      "message": "Hello Soltherra, I would like a quote for an EV charging point.",
+      "guide": {
+        "chip": "Before installing",
+        "title": "What we check for your charging point",
+        "sections": [
+          {
+            "title": "The electrical installation",
+            "items": [
+              "Available capacity at the board.",
+              "Distance from board to parking spot.",
+              "Protections and grounding required."
+            ]
+          },
+          {
+            "title": "Your use",
+            "text": [
+              "The vehicle, your mileage and charging hours define the charger power."
+            ]
+          },
+          {
+            "title": "With solar energy",
+            "text": [
+              "If you have or plan panels, we design charging around your own generation."
+            ]
+          }
+        ],
+        "faq-title": "Questions about charging points",
+        "faq": [
+          {
+            "q": "Can it be installed in a building?",
+            "a": "Yes, in buildings and car parks. In shared property, get the administration approval first."
+          },
+          {
+            "q": "Do I need solar panels?",
+            "a": "No. The charger can run on the grid and optionally on solar."
+          },
+          {
+            "q": "How much does it cost?",
+            "a": "It depends on the charger, the distance and the electrical works."
+          }
+        ]
+      },
+      "faq": [
+        {
+          "q": "Can it be installed in a building?",
+          "a": "Yes, in buildings and car parks. In shared property, get the administration approval first."
+        },
+        {
+          "q": "Do I need solar panels?",
+          "a": "No. The charger can run on the grid and optionally on solar."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "It depends on the charger, the distance and the electrical works."
+        }
+      ],
+      "cta": {
+        "title": "Charging at home or at work?",
+        "text": "Tell us your vehicle and where you park.",
+        "button": "Quote a charger",
+        "message": "Hello Soltherra, I would like a quote for an EV charging point."
+      }
+    }
+  },
+  "hours": {
+    "title": "Opening hours",
+    "lines": [
+      "Monday to Friday: 7 a.m. to 5 p.m.",
+      "Saturday: 8 a.m. to 4 p.m.",
+      "Sunday: closed"
+    ]
   }
 }

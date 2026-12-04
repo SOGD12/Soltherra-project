@@ -175,7 +175,8 @@ export function iniciarAnimaciones() {
     todos('[data-titulo]').forEach((h) => {
       // En celular Beneficios queda sin animación y Contacto solo hace fundido en el título.
       if (!conserva(h)) return h.closest('#beneficios') ? undefined : fundir([h])
-      const partido = splitText(h, { words: { wrap: 'clip' } })
+      // accessible: false: sin la copia oculta del texto, que dejaba el título repetido en el DOM que leen los buscadores.
+      const partido = splitText(h, { words: { wrap: 'clip' }, accessible: false })
       textos.push(partido)
       // Con IntersectionObserver (no con el cruce de una marca de scroll): si la página se recarga ya bajada,
       // o se entra por un ancla, el título arranca igual en vez de quedarse oculto.
@@ -207,7 +208,7 @@ export function iniciarAnimaciones() {
       fundir(todos('.bento__tarjeta'), 80)
       fundir(todos('.gestiones__lista li'))
       fundir(todos('.servicio .filas li'))
-      fundir(todos('.carrusel, .infografias__marco'))
+      fundir(todos('.infografias__marco'))
     } else {
       // ---------- Párrafos que se "llenan" de tinta palabra a palabra al hacer scroll ----------
       todos('[data-llenar]').forEach((p) => {
@@ -244,7 +245,6 @@ export function iniciarAnimaciones() {
       alEntrar('.bento__tarjeta', '.bento', { y: 60, delay: 110, duracion: 1100, escala: 0.94 })
       alEntrar('.gestiones__lista li', '.gestiones__lista', { y: 40, delay: 110 })
       alEntrar('.filas li', '.filas', { por: '.servicio', x: -24, delay: 80 })
-      alEntrar('.carrusel', '.carrusel', { y: 40, duracion: 1000 })
 
       // Infografías: las pestañas suben una tras otra, la frase las sigue y el marco aparece creciendo
       alEntrar('.infografias .pestanas__boton', '.infografias__texto', { y: 24, delay: 90 })

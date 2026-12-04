@@ -1,197 +1,298 @@
 /* Página de trabajos (/trabajos): galería de obras y beneficios. */
 
+/* Galería: todos los grupos seguidos, con un menú fijo bajo la cabecera para saltar entre ellos */
 .trabajos__barra {
-  display: grid;
-  gap: 16px;
+  position: sticky;
+  top: calc(max(var(--margen-cabecera), env(safe-area-inset-top)) + var(--alto-cabecera) + 8px);
+  z-index: 5;
   margin-bottom: 28px;
-}
-
-.carrusel__flechas {
-  display: none;
-  gap: 8px;
-  button {
-    display: grid;
-    place-items: center;
-    width: 52px;
-    height: 52px;
+  .pestanas {
+    position: relative;
+    flex-wrap: nowrap;
+    width: fit-content;
+    max-width: 100%;
+    margin-inline: auto;
+    padding: 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    background: var(--piedra-2);
+    border-radius: 999px;
+    box-shadow: 0 8px 24px rgb(11 59 90 / 0.14);
+  }
+  .pestanas__boton {
+    flex: none;
+    text-decoration: none;
+  }
+  .pestanas__boton[aria-current] {
     background: var(--suelo);
     color: var(--texto-claro);
-    border: 0;
-    border-radius: 50%;
-    cursor: pointer;
-    transition:
-    background-color 0.3s var(--ease),
-    transform 0.3s var(--ease);
-    &:hover {
-      background: var(--hoja);
-      transform: scale(1.06);
-    }
-    &:focus-visible {
-      border-radius: 50%;
+    .mi {
+      color: var(--sol);
     }
   }
-  .mi {
-    width: 1.4rem;
-    height: 1.4rem;
-  }
 }
 
-.carrusel {
-  --gap: 14px;
+/* Galería terminada: el menú se desvanece (visibility lo saca también del teclado y los lectores) */
+.trabajos__barra {
+  transition:
+    opacity 0.25s var(--ease),
+    translate 0.25s var(--ease),
+    visibility 0.25s;
 }
 
-.carrusel__ventana {
-  overflow: hidden;
-  border-radius: var(--r-tarjeta);
-  /* El arrastre vertical sigue desplazando la página; el horizontal mueve el carrusel (ver Trabajos.jsx) */
-  touch-action: pan-y;
-  cursor: grab;
+.trabajos__barra--fuera {
+  opacity: 0;
+  translate: 0 -10px;
+  visibility: hidden;
 }
 
-.carrusel[data-arrastrando] {
-  .carrusel__ventana {
-    cursor: grabbing;
-    user-select: none;
-  }
-  .carrusel__pista {
+@media (prefers-reduced-motion: reduce) {
+  .trabajos__barra {
     transition: none;
   }
-  .tarjeta img {
-    pointer-events: none;
-  }
 }
 
-.tarjeta img {
-  -webkit-user-drag: none;
-  user-select: none;
+.grupo {
+  scroll-margin-top: 76px;
 }
 
-.carrusel__pista {
-  display: flex;
-  gap: var(--gap);
-  transform: translateX(
-    calc(var(--i) * -1 * ((100% - (var(--v) - 1) * var(--gap)) / var(--v) + var(--gap)) + var(--dx, 0px))
-  );
-  transition: transform 1s var(--ease);
+.grupo + .grupo {
+  margin-top: clamp(44px, 6vw, 80px);
 }
 
-.tarjeta {
-  position: relative;
-  flex: 0 0 calc((100% - (var(--v) - 1) * var(--gap)) / var(--v));
-  aspect-ratio: 4 / 5;
-  overflow: hidden;
-  border-radius: var(--r-tarjeta);
-  background: var(--suelo);
-  color: var(--texto-claro);
-  isolation: isolate;
-  img {
-    position: absolute;
-    inset: 0;
-    z-index: -2;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 1.2s var(--ease);
-  }
+.grupo__titulo {
+  font-size: clamp(1.45rem, 1.1rem + 1.4vw, 2.1rem);
+  font-stretch: 108%;
+  letter-spacing: -0.03em;
+  margin-bottom: 20px;
 }
 
-.tarjeta__velo {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: linear-gradient(
-    180deg,
-    color-mix(in srgb, var(--suelo) 0%, transparent) 40%,
-    color-mix(in srgb, var(--suelo) 90%, transparent) 100%
-  );
-}
-
-.tarjeta:hover img {
-  transform: scale(1.06);
-}
-
-.tarjeta__texto {
-  position: absolute;
-  left: 22px;
-  right: 22px;
-  bottom: 22px;
+.obras {
   display: grid;
-  gap: 6px;
-  h3 {
-    font-size: 1.1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr));
+  gap: 24px 12px;
+}
+
+.obra {
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 18px;
+    background: var(--piedra-2);
+    margin-bottom: 10px;
+  }
+  h4 {
+    font-family: var(--display);
+    font-size: 0.95rem;
+    font-weight: 700;
     font-stretch: 104%;
-    line-height: 1.12;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin: 0 0 4px;
   }
   p {
     margin: 0;
-    color: var(--texto-claro);
-    /* --texto-claro-suave daba ~4.2:1 sobre el velo de --suelo */
+    font-size: 0.85rem;
+    line-height: 1.45;
+    color: var(--texto-suave);
+    text-align: start;
+    hyphens: manual;
   }
 }
 
-.carrusel__puntos button:focus-visible {
-  border-radius: 2px;
+/* Las filas se llenan siempre: ninguna foto queda sola dejando un hueco a su lado.
+   En dos columnas, si el total es impar la última ocupa el ancho entero. */
+@media (max-width: 759px) {
+  .obras {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  /* En celular el menú muestra solo el grupo que se está viendo; cambia al llegar al siguiente.
+     Es una etiqueta flotante, sin franja detrás: las fotos pasan por debajo. */
+  .trabajos__barra {
+    pointer-events: none;
+    .pestanas {
+      width: 100%;
+      justify-content: center;
+      padding: 0 0 14px;
+      margin-bottom: -14px;
+      overflow: visible;
+      background: none;
+      box-shadow: none;
+      /* para animar entre ancho completo y el ancho del texto; donde no exista, cambia sin animación */
+      interpolate-size: allow-keywords;
+    }
+    .pestanas__boton:not([aria-current]) {
+      display: none;
+    }
+    /* Vidrio líquido, sutil: azul oscuro casi opaco (el texto blanco se lee también sobre una foto clara),
+       desenfoque de lo que pasa detrás y un filo de luz en el borde. */
+    .pestanas__boton[aria-current] {
+      /* Al empezar es ancho y hace de título del primer grupo. La altura no cambia: así nada salta al encogerse. */
+      width: 100%;
+      min-height: 56px;
+      /* Una sola línea también con el nombre más largo: la letra se ajusta al ancho del celular */
+      font-size: clamp(0.78rem, 3.7vw, 1.1rem);
+      white-space: nowrap;
+      gap: 8px;
+      justify-content: center;
+      max-width: 100%;
+      padding: 0 16px;
+      transition:
+        width 0.35s var(--ease),
+        font-size 0.35s var(--ease);
+      text-align: center;
+      background:
+        linear-gradient(180deg, rgb(255 255 255 / 0.14), rgb(255 255 255 / 0) 55%),
+        rgb(13 62 94 / 0.76);
+      -webkit-backdrop-filter: blur(14px) saturate(170%);
+      backdrop-filter: blur(14px) saturate(170%);
+      border: 1px solid rgb(255 255 255 / 0.28);
+      box-shadow:
+        inset 0 1px 0 rgb(255 255 255 / 0.3),
+        0 8px 22px rgb(11 59 90 / 0.22);
+    }
+  }
+  .trabajos__barra--pegada .pestanas__boton[aria-current] {
+    width: fit-content;
+    font-size: clamp(0.78rem, 3.6vw, 0.975rem);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .trabajos__barra .pestanas__boton[aria-current] {
+      transition: none;
+    }
+  }
+  /* Pantallas muy angostas (plegable cerrado): ahí sí van dos líneas, parejas y junto al icono */
+  @media (max-width: 339px) {
+    .trabajos__barra .pestanas__boton[aria-current] {
+      white-space: normal;
+      line-height: 1.2;
+      span:last-child {
+        /* la caja del texto se ciñe a las dos líneas: sin esto el icono queda solo en el borde */
+        flex: 0 1 auto;
+        max-width: 9.2em;
+        text-wrap: balance;
+      }
+    }
+  }
+  /* El título del primer grupo ya lo dice el botón ancho: queda solo para lectores y buscadores */
+  .grupo:first-child .grupo__titulo {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  /* Sin desenfoque disponible, o si se pide menos transparencia: fondo sólido */
+  @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    .trabajos__barra .pestanas__boton[aria-current] {
+      background: var(--suelo);
+    }
+  }
+  @media (prefers-reduced-transparency: reduce) {
+    .trabajos__barra .pestanas__boton[aria-current] {
+      background: var(--suelo);
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+    }
+  }
+  .obra:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    img {
+      aspect-ratio: 2 / 1;
+    }
+  }
 }
 
-.carrusel__puntos {
-  display: flex;
-  flex-wrap: wrap;
+@media (min-width: 760px) {
+  /* Seis pistas: cada foto toma dos (tres por fila). Si sobra una, las cuatro últimas van de a dos por fila;
+     si sobran dos, esas dos se reparten la fila. */
+  .obras {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: clamp(28px, 3vw, 40px) clamp(14px, 2vw, 20px);
+  }
+  .obra {
+    grid-column: span 2;
+    img {
+      aspect-ratio: auto;
+      height: clamp(240px, 26vw, 320px);
+      border-radius: var(--r-tarjeta);
+      margin-bottom: 14px;
+    }
+    h4 {
+      font-size: 1.15rem;
+    }
+    p {
+      font-size: 0.95rem;
+    }
+  }
+  .obra:nth-child(3n + 1):nth-last-child(4),
+  .obra:nth-child(3n + 1):nth-last-child(4) ~ .obra,
+  .obra:nth-child(3n + 1):nth-last-child(2),
+  .obra:nth-child(3n + 1):nth-last-child(2) ~ .obra {
+    grid-column: span 3;
+  }
+  /* El menú ocupa todo el ancho y reparte el espacio entre las cinco categorías, sin cortar ninguna */
+  .trabajos__barra {
+    .pestanas {
+      width: 100%;
+      gap: 4px;
+    }
+    .pestanas__boton {
+      flex: 1 1 auto;
+      justify-content: center;
+      gap: 8px;
+      padding: 4px 12px;
+      font-size: 0.875rem;
+      line-height: 1.2;
+      text-align: center;
+    }
+  }
+}
+
+/* Zona de trabajo: sede y cobertura, a todo el ancho y centrada */
+.zona {
+  display: grid;
+  grid-template-columns: auto auto;
   justify-content: center;
-  gap: 6px;
-  margin-top: 20px;
-  button {
-    position: relative;
-    width: 24px;
-    height: 44px;
-    padding: 0;
-    background: none;
-    border: 0;
-    cursor: pointer;
-    transition: width 0.4s var(--ease);
+  align-content: center;
+  column-gap: 16px;
+  row-gap: 4px;
+  margin-top: clamp(36px, 4vw, 56px);
+  padding: 24px 20px;
+  background: var(--suelo);
+  border-radius: var(--r-tarjeta);
+  p {
+    margin: 0;
+    grid-column: 2;
+    line-height: 1.35;
+    text-align: start;
+    hyphens: manual;
+    color: var(--texto-claro-suave);
+  }
+  .zona__titulo {
+    font-family: var(--display);
+    font-weight: 700;
+    font-stretch: 106%;
+    font-size: 1.25rem;
+    line-height: 1.1;
+    color: var(--texto-claro);
   }
 }
 
-.carrusel__puntos button::before,
-.carrusel__puntos button::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  top: 50%;
-  height: 4px;
-  margin-top: -2px;
-  border-radius: 2px;
-}
-
-.carrusel__puntos {
-  button::before {
-    right: 0;
-    background: rgb(11 59 90 / 0.6);
-    /* indicador inactivo ≥3:1 sobre el fondo */
-  }
-  button[aria-current='true'] {
-    width: 56px;
-  }
-  button::after {
-    right: 0;
-    background: var(--hoja);
-    transform: scaleX(0);
-    transform-origin: left;
-  }
-  button[aria-current='true']::after {
-    transform: scaleX(1);
-  }
-  button[data-auto='si']::after {
-    animation: llenar 3s linear both;
-  }
-}
-
-@keyframes llenar {
-  from {
-    transform: scaleX(0);
-  }
-  to {
-    transform: scaleX(1);
-  }
+.zona__icono {
+  grid-row: span 2;
+  align-self: center;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--hoja-viva);
+  color: var(--tinta-sobre-viva);
 }
 
 /* Trabajos y Beneficios comparten fondo: sin esto el hueco entre ambos es el doble que el de las demás secciones */
@@ -256,27 +357,9 @@
   }
 }
 
-/* ---------- Tablet ---------- */
-
-@media (min-width: 640px) {
-  .trabajos__barra {
-    grid-template-columns: 1fr auto;
-    align-items: center;
-  }
-  .carrusel__flechas {
-    display: flex;
-  }
-}
-
 /* ---------- Escritorio ---------- */
 
 @media (min-width: 900px) {
-  .trabajos__barra {
-    margin-bottom: 32px;
-  }
-  .carrusel {
-    --gap: 20px;
-  }
   .beneficios__rejilla {
     grid-template-columns: 5fr 7fr;
     gap: 96px;
@@ -288,189 +371,9 @@
   }
 }
 
-/* ---------- Móvil ---------- */
-
-@media (max-width: 899px) {
-  .trabajos {
-    content-visibility: auto;
-    contain-intrinsic-size: auto 900px;
-  }
-  .trabajos {
-    contain-intrinsic-size: auto 800px;
-  }
-}
-
-@media (max-width: 639px) {
+/* Celular acostado: hay muy poca altura para dejar el menú fijo */
+@media (max-height: 500px) {
   .trabajos__barra {
-    .pestanas {
-      flex-wrap: nowrap;
-      overflow-x: auto;
-      margin-inline: calc(var(--gutter) * -1);
-      padding-inline: var(--gutter);
-      scroll-snap-type: x proximity;
-      scrollbar-width: none;
-      &::-webkit-scrollbar {
-        display: none;
-      }
-    }
-  }
-  .tarjeta {
-    aspect-ratio: 4 / 4.4;
-  }
-}
-
-/* Catálogo de obras por tipo de sistema (texto de todas las obras, también para buscadores) */
-.catalogo {
-  margin-top: clamp(56px, 7vw, 104px);
-}
-.catalogo__cabeza {
-  display: grid;
-  gap: 24px;
-  align-items: end;
-  margin-bottom: clamp(28px, 4vw, 44px);
-}
-.catalogo h2 {
-  font-size: clamp(1.8rem, 1.1rem + 2.4vw, 2.8rem);
-  font-stretch: 108%;
-  line-height: 1.05;
-  letter-spacing: -0.035em;
-  margin-bottom: 16px;
-}
-.catalogo__intro {
-  max-width: 68ch;
-  color: var(--texto-suave);
-  margin: 0;
-}
-/* Zona de trabajo: sede y cobertura */
-.catalogo__zona {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  column-gap: 16px;
-  align-items: center;
-  padding: 20px 24px;
-  background: var(--suelo);
-  color: var(--texto-claro);
-  border-radius: var(--r-tarjeta);
-}
-.catalogo__zona p {
-  margin: 0;
-  grid-column: 2;
-  color: var(--texto-claro-suave);
-}
-.catalogo__zona .catalogo__zona-titulo {
-  font-family: var(--display);
-  font-weight: 700;
-  font-stretch: 106%;
-  font-size: 1.25rem;
-  line-height: 1.1;
-  color: var(--texto-claro);
-}
-.catalogo__zona-icono {
-  grid-row: span 2;
-  display: grid;
-  place-items: center;
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  background: var(--hoja-viva);
-  color: var(--tinta-sobre-viva);
-}
-
-/* Un panel por tipo de sistema, uno debajo de otro: a la izquierda el tipo y el total, a la derecha sus obras en filas alineadas */
-.catalogo__grupos {
-  display: grid;
-  gap: 16px;
-}
-.catalogo__grupo {
-  display: grid;
-  gap: 8px 40px;
-  padding: clamp(20px, 2.6vw, 32px);
-  background: var(--piedra);
-  border-radius: var(--r-tarjeta);
-}
-.catalogo__grupo header {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  align-self: start;
-}
-.catalogo__icono {
-  display: grid;
-  place-items: center;
-  flex: none;
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  background: var(--menta);
-  color: var(--hoja);
-}
-.catalogo__grupo h3 {
-  font-size: clamp(1.15rem, 1rem + 0.5vw, 1.4rem);
-  font-stretch: 106%;
-  line-height: 1.1;
-  letter-spacing: -0.025em;
-}
-.catalogo__cuenta {
-  margin-left: auto;
-  flex: none;
-  min-width: 32px;
-  padding: 4px 10px;
-  border-radius: 999px;
-  background: var(--piedra-2);
-  color: var(--texto);
-  font-weight: 700;
-  font-size: 0.85rem;
-  text-align: center;
-}
-.catalogo__grupo ul {
-  display: grid;
-  column-gap: 40px;
-  align-content: start;
-}
-.catalogo__grupo li {
-  padding-block: 14px;
-  border-top: 1px solid var(--linea);
-}
-.catalogo__grupo h4 {
-  font-family: var(--display);
-  font-size: 1rem;
-  font-weight: 700;
-  font-stretch: 104%;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
-  margin: 0 0 4px;
-}
-.catalogo__grupo li p {
-  margin: 0;
-  font-size: 0.95rem;
-  color: var(--texto-suave);
-}
-@media (min-width: 900px) {
-  .catalogo__cabeza {
-    grid-template-columns: 1fr auto;
-  }
-  .catalogo__grupo {
-    grid-template-columns: 260px 1fr;
-  }
-  .catalogo__grupo header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 14px;
-  }
-  .catalogo__cuenta {
-    margin-left: 0;
-  }
-  .catalogo__grupo ul {
-    grid-template-columns: 1fr 1fr;
-  }
-  /* El primer renglón de obras no necesita línea arriba: ya lo separa el panel */
-  .catalogo__grupo li:nth-child(-n + 2) {
-    border-top: 0;
-    padding-top: 0;
-  }
-}
-@media (max-width: 899px) {
-  .catalogo__grupo li:first-child {
-    border-top: 0;
+    position: static;
   }
 }

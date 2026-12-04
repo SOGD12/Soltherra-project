@@ -1,5 +1,6 @@
 import { TEL, TEL2, CORREO, DIRECCION, WA, wa } from './data/contenido.js'
 import { PAGINAS, navegar } from './ruta.js'
+import { rutaDe } from './rutas.js'
 
 // WebMCP: exposes tools to in-browser agents (navigator.modelContext). Does nothing if the browser lacks support.
 // Read-only and navigation only: it never submits data on the visitor's behalf; contact goes through a WhatsApp link.
@@ -19,7 +20,7 @@ export function registerWebMcpTools() {
     },
     {
       name: 'go_to_page',
-      description: 'Opens a page of the Soltherra website: inicio (home), servicios, como-funciona, trabajos, contacto, privacidad or terminos.',
+      description: 'Opens a page of the Soltherra website: inicio (home), servicios, como-funciona, trabajos, contacto, calentadores (solar water heaters), piscinas (pool heating), mantenimiento (maintenance), cargadores (EV chargers), privacidad or terminos.',
       inputSchema: {
         type: 'object',
         properties: { page: { type: 'string', enum: PAGINAS, description: 'Page to open' } },
@@ -27,7 +28,7 @@ export function registerWebMcpTools() {
       },
       execute: async ({ page }) => {
         if (!PAGINAS.includes(page)) return reply({ error: 'Unknown page', pages: PAGINAS })
-        navegar(page === 'inicio' ? '/' : `/${page}`)
+        navegar(rutaDe(page, 'es'))
         return reply({ ok: true, page })
       },
     },

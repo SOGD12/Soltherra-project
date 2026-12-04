@@ -531,9 +531,26 @@
     grid-column: span 2;
     width: auto;
   }
+  /* Los cinco pasos, igual que los servicios (tres y dos centrados): en cinco columnas no caben los títulos
+     y la página se desplazaba de lado */
   .resumen__pasos {
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 16px;
+  }
+  .resumen__paso {
+    grid-column: span 2;
+  }
+  .resumen__paso:nth-child(4) {
+    grid-column: 2 / span 2;
+  }
+}
+@media (min-width: 1200px) {
+  .resumen__pasos {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .resumen__paso,
+  .resumen__paso:nth-child(4) {
+    grid-column: auto;
   }
 }
 

@@ -5,7 +5,8 @@ import react from '@vitejs/plugin-react'
 import { createServer, defineConfig, loadEnv } from 'vite'
 import { DOMINIO_POR_DEFECTO as SEO_DOMINIO, altSocial, datosEmpresa, datosEstructurados, seoDe, tituloNoEncontrada } from './src/seo.js'
 import { HREFLANG, IDIOMAS, LOCALE_OG, PAGINAS, rutaDe, slugDe, versiones } from './src/rutas.js'
-import { DIRECCION, TEL } from './src/data/contenido.js'
+import { DIRECCION, TEL, TEL2, CORREO, FICHA_GOOGLE } from './src/data/contenido.js'
+import TRABAJOS from './src/data/imagenes/trabajos.json' with { type: 'json' }
 
 const DOMINIO_POR_DEFECTO = SEO_DOMINIO
 
@@ -47,12 +48,13 @@ function seo(siteUrl) {
           ...versiones(pagina).map((v) => `<xhtml:link rel="alternate" hreflang="${v.hreflang}" href="${base}${v.ruta}"/>`),
           `<xhtml:link rel="alternate" hreflang="x-default" href="${base}${rutaDe(pagina, 'es')}"/>`,
         ]
-        return `  <url><loc>${base}${rutaDe(pagina, idioma)}</loc><lastmod>${lastmod}</lastmod>${alternas.join('')}</url>`
+        const fotos = pagina === 'trabajos' ? TRABAJOS.map((w) => `<image:image><image:loc>${base}${w.foto}</image:loc></image:image>`).join('') : ''
+        return `  <url><loc>${base}${rutaDe(pagina, idioma)}</loc><lastmod>${lastmod}</lastmod>${alternas.join('')}${fotos}</url>`
       })
       this.emitFile({
         type: 'asset',
         fileName: 'sitemap.xml',
-        source: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`,
+        source: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls.join('\n')}\n</urlset>\n`,
       })
     },
   }
@@ -193,6 +195,10 @@ ${links('en').join('\n')}
 ## Contacto
 
 - WhatsApp: ${TEL}
+- Teléfono: ${TEL2}
+- Correo: ${CORREO}
+- Horario: lunes a viernes 7:00-17:00, sábado 8:00-16:00, domingo cerrado
+- Ficha de Google: ${FICHA_GOOGLE}
 - Dirección: ${DIRECCION}, Valle del Cauca, Colombia
 
 ## Más
@@ -289,7 +295,7 @@ ${Object.entries(CABECERAS)
 
   # RFC 8288: recursos para agentes. El HTML y el Markdown cambian según la cabecera Accept.
   # (La versión en Markdown de cada página va en su <link rel="alternate">, no en una cabecera global.)
-  Header always set Link "</llms.txt>; rel=\\"describedby\\"; type=\\"text/plain\\", </sitemap.xml>; rel=\\"sitemap\\"; type=\\"application/xml\\""
+  Header always set Link "</llms.txt>; rel=describedby, </sitemap.xml>; rel=sitemap"
   Header append Vary Accept
 
   SetEnvIf Request_URI "^/assets/" CACHE_LARGA

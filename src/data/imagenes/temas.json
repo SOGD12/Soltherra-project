@@ -1,0 +1,30 @@
+{
+  "calentadores": {
+    "foto": "/img/colectores.webp",
+    "ancho": 1600,
+    "alto": 1200,
+    "alt": "Colectores solares térmicos de tubos al vacío instalados junto a una casa",
+    "altEn": "Evacuated tube solar thermal collectors installed next to a house"
+  },
+  "piscinas": {
+    "foto": "/img/piscina.webp",
+    "ancho": 1600,
+    "alto": 640,
+    "alt": "Piscina con colectores solares térmicos sobre una estructura junto al agua",
+    "altEn": "Pool with solar thermal collectors on a structure next to the water"
+  },
+  "mantenimiento": {
+    "foto": "/img/multimetro.webp",
+    "ancho": 900,
+    "alto": 1200,
+    "alt": "Multímetro midiendo el voltaje de un banco de baterías",
+    "altEn": "Multimeter measuring the voltage of a battery bank"
+  },
+  "cargadores": {
+    "foto": "/img/ev-cargador-evinka.webp",
+    "ancho": 1400,
+    "alto": 1050,
+    "alt": "Cargador de vehículo eléctrico instalado en la pared de un parqueadero con su tablero de protecciones",
+    "altEn": "Electric vehicle charger on a car park wall with its protection board"
+  }
+}

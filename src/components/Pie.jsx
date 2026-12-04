@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
-import { WA, INSTAGRAM, FACEBOOK, TEL, TEL2, CORREO, DIRECCION, nav } from '../data/contenido.js'
+import { guias, WA, INSTAGRAM, FACEBOOK, TEL, TEL2, CORREO, DIRECCION, nav } from '../data/contenido.js'
 import { EVENTO_ABRIR } from '../analitica.js'
+import Horario from './Horario.jsx'
 import useEnlace from '../hooks/useEnlace.js'
 
 // Número para el enlace tel: (solo dígitos y el +).
@@ -47,6 +48,16 @@ export default function Pie() {
               </li>
             </ul>
           </div>
+          <nav className="pie__guias" aria-label={t('footer.guides')}>
+            <p className="pie__titulo">{t('footer.guides')}</p>
+            <ul>
+              {guias.map(([clave, h]) => (
+                <li key={h}>
+                  <a href={enlace(h)}>{t(`landing.${clave}.menu`)}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
           {/* Nombre, dirección y teléfono visibles en todas las páginas: coinciden con los del JSON-LD (seo.js) y con /contacto. */}
           <address className="pie__contacto">
             <p className="pie__titulo">{t('footer.contact')}</p>
@@ -61,6 +72,9 @@ export default function Pie() {
                 <a href={`mailto:${CORREO}`}>{CORREO}</a>
               </li>
               <li className="pie__direccion">{DIRECCION}</li>
+              <li>
+                <Horario />
+              </li>
             </ul>
           </address>
         </div>

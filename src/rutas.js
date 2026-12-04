@@ -4,11 +4,12 @@
 // Español en la raíz (/servicios) e inglés bajo /en (/en/services). Cada idioma tiene su propia dirección:
 // así los buscadores pueden indexar los dos y enlazarlos entre sí con hreflang.
 export const IDIOMAS = ['es', 'en']
-export const PAGINAS = ['inicio', 'servicios', 'como-funciona', 'trabajos', 'contacto', 'privacidad', 'terminos']
+export const PAGINAS_TEMA = ['calentadores', 'piscinas', 'mantenimiento', 'cargadores']
+export const PAGINAS = ['inicio', 'servicios', 'como-funciona', 'trabajos', 'contacto', ...PAGINAS_TEMA, 'privacidad', 'terminos']
 
 const SLUGS = {
-  es: { inicio: '', servicios: 'servicios', 'como-funciona': 'como-funciona', trabajos: 'trabajos', contacto: 'contacto', privacidad: 'privacidad', terminos: 'terminos' },
-  en: { inicio: '', servicios: 'services', 'como-funciona': 'how-it-works', trabajos: 'projects', contacto: 'contact', privacidad: 'privacy', terminos: 'terms' },
+  es: { calentadores: 'calentadores-solares-cali', piscinas: 'climatizacion-piscinas-energia-solar', mantenimiento: 'mantenimiento-paneles-solares', cargadores: 'cargadores-vehiculos-electricos', inicio: '', servicios: 'servicios', 'como-funciona': 'como-funciona', trabajos: 'trabajos', contacto: 'contacto', privacidad: 'privacidad', terminos: 'terminos' },
+  en: { calentadores: 'solar-water-heaters-cali', piscinas: 'solar-pool-heating', mantenimiento: 'solar-panel-maintenance', cargadores: 'ev-chargers', inicio: '', servicios: 'services', 'como-funciona': 'how-it-works', trabajos: 'projects', contacto: 'contact', privacidad: 'privacy', terminos: 'terms' },
 }
 
 // Etiqueta hreflang de cada idioma y su equivalente de og:locale.

@@ -38,13 +38,14 @@
     "about": "Quiénes somos",
     "privacy": "Política de privacidad",
     "terms": "Términos y condiciones",
-    "cookies": "Preferencias de cookies"
+    "cookies": "Preferencias de cookies",
+    "guides": "Guías"
   },
   "home": {
     "hero": {
       "chip": "Sede en Cali · Instalamos en todo Colombia",
-      "title-accent": "Energía solar en todo Colombia",
-      "title-rest": " para tu hogar, empresa o institución",
+      "title-accent": "Paneles solares en Cali",
+      "title-rest": " y energía solar para toda Colombia",
       "subtitle": "Diseñamos e instalamos sistemas solares fotovoltaicos y solares térmicos, con cumplimiento normativo e ingeniería de alta calidad.",
       "services": "Ver servicios",
       "scroll-down": "Bajar al contenido"
@@ -401,11 +402,6 @@
       "mantenimiento": "Mantenimiento y medición",
       "ev": "Carga de vehículos eléctricos"
     },
-    "previous": "Trabajo anterior",
-    "next": "Trabajo siguiente",
-    "carousel-label": "carrusel",
-    "choose-label": "Elegir trabajo",
-    "go-to": "Ir al trabajo {{n}}",
     "benefits": {
       "chip": "Beneficios",
       "title-before": "Por qué pasarte al ",
@@ -426,8 +422,6 @@
     },
     "gallery-title": "Obras por tipo de sistema",
     "catalog": {
-      "title": "Obras por tipo de sistema",
-      "intro": "Estas son obras reales de nuestro equipo, agrupadas por tipo de sistema: fotovoltaico, térmico, climatización de piscinas y jacuzzis, mantenimiento y medición, y carga de vehículos eléctricos. Cada ficha describe lo que se ve en la foto.",
       "coverage-title": "Sede en Cali",
       "coverage-text": "Trabajamos en todo Colombia."
     }
@@ -465,7 +459,8 @@
       "note": "Esta página no guarda tus datos: se abrirá WhatsApp con tu mensaje listo para enviar."
     },
     "whatsapp": "Hola Soltherra, soy {{name}}. Me interesa: {{service}}.",
-    "next": "Al enviar el formulario se abre WhatsApp con tu mensaje listo. Un experto de Soltherra te responde por ahí, resuelve tus dudas y coordina contigo la visita técnica. Con esa información preparamos tu cotización. Si prefieres, también puedes llamarnos o escribirnos por correo."
+    "next": "Al enviar el formulario se abre WhatsApp con tu mensaje listo. Un experto de Soltherra te responde por ahí, resuelve tus dudas y coordina contigo la visita técnica. Con esa información preparamos tu cotización. Si prefieres, también puedes llamarnos o escribirnos por correo.",
+    "review-link": "Ver opiniones o dejar tu reseña en Google"
   },
   "terms": {
     "title": "Términos y condiciones",
@@ -554,11 +549,11 @@
       "title": "Página no encontrada | Soltherra"
     },
     "inicio": {
-      "title": "Paneles solares en Cali y toda Colombia | Soltherra",
-      "description": "Soltherra, empresa de energía solar con sede en Cali. Instalamos paneles solares, calentadores solares y climatización de piscinas en todo el país."
+      "title": "Paneles solares en Cali: instalación | Soltherra",
+      "description": "Instalamos paneles solares en Cali para hogares, empresas e instituciones: ingeniería, trámites, instalación y mantenimiento. Cotiza por WhatsApp."
     },
     "servicios": {
-      "title": "Instalación de paneles solares en Colombia | Soltherra",
+      "title": "Servicios de energía solar para casas y empresas | Soltherra",
       "description": "Diseñamos e instalamos paneles solares, calentadores, climatización de piscinas y cargadores eléctricos en todo el país, con trámites y mantenimiento."
     },
     "como-funciona": {
@@ -566,11 +561,11 @@
       "description": "Así convierte un sistema solar la luz en electricidad para tu casa o empresa, y así trabajamos: ingeniería, trámites, instalación y monitoreo."
     },
     "trabajos": {
-      "title": "Proyectos de instalación de paneles solares | Soltherra",
+      "title": "Fotos de nuestras instalaciones solares | Soltherra",
       "description": "Fotos de instalaciones reales de Soltherra: paneles, inversores, baterías, colectores térmicos y mantenimiento de sistemas solares."
     },
     "contacto": {
-      "title": "Cotiza paneles solares en Colombia | Soltherra",
+      "title": "Contacto, horario y cotización en Cali | Soltherra",
       "description": "Escríbenos por WhatsApp al +57 313 813 0046 y un experto te responde, o visita nuestra sede en la Calle 28 N.º 86-70, Cali."
     },
     "terminos": {
@@ -580,6 +575,22 @@
     "privacidad": {
       "title": "Política de privacidad y datos personales | Soltherra",
       "description": "Cómo trata Soltherra S.A.S. los datos que dejas en el formulario de contacto: qué se usa, para qué, dónde queda y cómo ejercer tus derechos."
+    },
+    "calentadores": {
+      "title": "Calentadores solares en Cali: instalación | Soltherra",
+      "description": "Calentadores solares de agua en Cali para casas, edificios y empresas: dimensionamiento, instalación y mantenimiento. Cotiza por WhatsApp."
+    },
+    "piscinas": {
+      "title": "Climatización de piscinas con energía solar | Soltherra",
+      "description": "Calentamiento solar de piscinas y jacuzzis: diseño, colectores, bombeo, instalación y mantenimiento. Empresa de Cali, instalamos en Colombia."
+    },
+    "mantenimiento": {
+      "title": "Mantenimiento de paneles solares en Cali | Soltherra",
+      "description": "Mantenimiento preventivo y correctivo de paneles solares, inversores, baterías y calentadores solares. Sede en Cali, atendemos en Colombia."
+    },
+    "cargadores": {
+      "title": "Cargadores para vehículos eléctricos en Cali | Soltherra",
+      "description": "Instalación de puntos de carga para carros eléctricos en casas, edificios, empresas y parqueaderos, con protecciones. Cotiza en Cali."
     }
   },
   "guide": {
@@ -651,6 +662,10 @@
         {
           "q": "¿Cómo pido una cotización?",
           "a": "Escríbenos por WhatsApp o usa el formulario para pedir la [cotización de tu sistema solar](/contacto). Con tu factura de energía podemos darte una propuesta ajustada a tu consumo."
+        },
+        {
+          "q": "¿Qué horario tienen?",
+          "a": "Atendemos de lunes a viernes de 7 a. m. a 5 p. m. y los sábados de 8 a. m. a 4 p. m. Los domingos está cerrado."
         }
       ]
     },
@@ -813,10 +828,321 @@
     }
   },
   "cookies": {
-    "title": "Uso de cookies en este sitio web",
-    "text": "En Soltherra S.A.S. utilizamos cookies propias y de terceros (Google Analytics) para elaborar información estadística y mejorar el funcionamiento del sitio y tu experiencia. No usamos cookies de publicidad. Solo activaremos las cookies de medición si las aceptas, y puedes cambiar tu decisión cuando quieras desde «Preferencias de cookies», en el pie de página. Tratamos tus datos conforme a la Ley 1581 de 2012. Conoce más en nuestra",
+    "title": "Cookies de medición",
+    "text": "Usamos Google Analytics solo si aceptas, sin publicidad (Ley 1581 de 2012). Más en la",
     "link": "política de privacidad",
     "accept": "Aceptar",
     "reject": "Rechazar"
+  },
+  "landing": {
+    "calentadores": {
+      "menu": "Calentadores solares en Cali",
+      "more": "Más sobre calentadores solares",
+      "chip": "Agua caliente solar",
+      "title-before": "Calentadores solares en ",
+      "title-accent": "Cali",
+      "intro": "Diseñamos, instalamos y mantenemos calentadores solares de agua para casas, edificios, empresas e instituciones de Cali y de todo Colombia.",
+      "message": "Hola Soltherra, quiero cotizar un calentador solar.",
+      "guide": {
+        "chip": "Cómo elegir",
+        "title": "Lo que define tu calentador solar",
+        "sections": [
+          {
+            "title": "Cuánta agua caliente usas",
+            "text": [
+              "El tamaño del tanque y la cantidad de colectores salen del consumo real: cuántas personas usan agua caliente, a qué horas y en cuántos puntos (duchas, cocina, lavandería)."
+            ]
+          },
+          {
+            "title": "Qué revisamos antes de cotizar",
+            "items": [
+              "Espacio y orientación de la cubierta o terraza.",
+              "Presión de agua disponible y recorrido de las tuberías.",
+              "Si necesitas un respaldo para días muy nublados.",
+              "Estado de la instalación hidráulica existente."
+            ]
+          },
+          {
+            "title": "Qué incluye el trabajo",
+            "text": [
+              "Dimensionamiento de colectores y tanque, instalación, puesta en marcha y, después, mantenimiento preventivo y correctivo."
+            ]
+          }
+        ],
+        "faq-title": "Preguntas sobre calentadores solares",
+        "faq": [
+          {
+            "q": "¿Cuánto cuesta un calentador solar en Cali?",
+            "a": "Depende del tamaño del tanque, del tipo de colector y de la instalación. Cotizamos cada caso según cuántas personas usan agua caliente y cómo es tu cubierta."
+          },
+          {
+            "q": "¿Funciona cuando está nublado?",
+            "a": "Sí, aunque calienta menos. El tanque guarda el agua caliente y el diseño puede incluir un respaldo para los días de poca radiación."
+          },
+          {
+            "q": "¿Necesita mantenimiento?",
+            "a": "Sí. Conviene revisar colectores, tanque, tuberías y conexiones, y limpiar según el estado del agua y de la cubierta."
+          },
+          {
+            "q": "¿Un calentador solar es lo mismo que un panel solar?",
+            "a": "No. El calentador solar produce calor para el agua; el panel fotovoltaico produce electricidad."
+          }
+        ]
+      },
+      "faq": [
+        {
+          "q": "¿Cuánto cuesta un calentador solar en Cali?",
+          "a": "Depende del tamaño del tanque, del tipo de colector y de la instalación. Cotizamos cada caso según cuántas personas usan agua caliente y cómo es tu cubierta."
+        },
+        {
+          "q": "¿Funciona cuando está nublado?",
+          "a": "Sí, aunque calienta menos. El tanque guarda el agua caliente y el diseño puede incluir un respaldo para los días de poca radiación."
+        },
+        {
+          "q": "¿Necesita mantenimiento?",
+          "a": "Sí. Conviene revisar colectores, tanque, tuberías y conexiones, y limpiar según el estado del agua y de la cubierta."
+        },
+        {
+          "q": "¿Un calentador solar es lo mismo que un panel solar?",
+          "a": "No. El calentador solar produce calor para el agua; el panel fotovoltaico produce electricidad."
+        }
+      ],
+      "cta": {
+        "title": "¿Quieres agua caliente con el sol?",
+        "text": "Cuéntanos cuántas personas son y dónde está el proyecto.",
+        "button": "Cotizar calentador",
+        "message": "Hola Soltherra, quiero cotizar un calentador solar."
+      }
+    },
+    "piscinas": {
+      "menu": "Climatización de piscinas",
+      "more": "Más sobre climatización de piscinas",
+      "chip": "Piscinas y jacuzzis",
+      "title-before": "Climatización de piscinas con ",
+      "title-accent": "energía solar",
+      "intro": "Calentamos piscinas y jacuzzis con sistemas solares térmicos, sin gas y con el consumo eléctrico de la bomba. Sede en Cali, instalamos en todo Colombia.",
+      "message": "Hola Soltherra, quiero cotizar la climatización solar de mi piscina.",
+      "guide": {
+        "chip": "Cómo funciona",
+        "title": "Qué necesita tu piscina para calentarse con el sol",
+        "sections": [
+          {
+            "title": "El principio",
+            "text": [
+              "El agua de la piscina pasa por colectores solares, recoge calor y vuelve a la piscina impulsada por un equipo de bombeo."
+            ]
+          },
+          {
+            "title": "Qué determina el diseño",
+            "items": [
+              "Superficie y volumen de la piscina o jacuzzi.",
+              "Horas de uso y temperatura que quieres alcanzar.",
+              "Exposición al viento y si la piscina se cubre cuando no se usa.",
+              "Espacio disponible para los colectores y distancia al cuarto de máquinas."
+            ]
+          },
+          {
+            "title": "Qué hacemos",
+            "text": [
+              "Diseñamos el sistema, instalamos colectores y bombeo, lo ponemos en marcha y lo mantenemos."
+            ]
+          }
+        ],
+        "faq-title": "Preguntas sobre piscinas climatizadas",
+        "faq": [
+          {
+            "q": "¿Cuánto cuesta climatizar una piscina con energía solar?",
+            "a": "Depende del volumen de la piscina, de la temperatura que buscas y del espacio para colectores. Lo cotizamos después de revisar esos datos."
+          },
+          {
+            "q": "¿Sirve para un jacuzzi?",
+            "a": "Sí, diseñamos sistemas para piscinas y jacuzzis."
+          },
+          {
+            "q": "¿Ayuda tapar la piscina?",
+            "a": "Sí. Una cubierta reduce la pérdida de calor, sobre todo de noche y con viento, y permite aprovechar mejor el sistema."
+          },
+          {
+            "q": "¿Puedo usar mi bomba actual?",
+            "a": "Depende de su capacidad y estado. Se revisa en la visita técnica."
+          }
+        ]
+      },
+      "faq": [
+        {
+          "q": "¿Cuánto cuesta climatizar una piscina con energía solar?",
+          "a": "Depende del volumen de la piscina, de la temperatura que buscas y del espacio para colectores. Lo cotizamos después de revisar esos datos."
+        },
+        {
+          "q": "¿Sirve para un jacuzzi?",
+          "a": "Sí, diseñamos sistemas para piscinas y jacuzzis."
+        },
+        {
+          "q": "¿Ayuda tapar la piscina?",
+          "a": "Sí. Una cubierta reduce la pérdida de calor, sobre todo de noche y con viento, y permite aprovechar mejor el sistema."
+        },
+        {
+          "q": "¿Puedo usar mi bomba actual?",
+          "a": "Depende de su capacidad y estado. Se revisa en la visita técnica."
+        }
+      ],
+      "cta": {
+        "title": "¿Tienes una piscina que quieres usar tibia?",
+        "text": "Envíanos las medidas y la ciudad.",
+        "button": "Cotizar mi piscina",
+        "message": "Hola Soltherra, quiero cotizar la climatización solar de mi piscina."
+      }
+    },
+    "mantenimiento": {
+      "menu": "Mantenimiento de paneles solares",
+      "more": "Más sobre mantenimiento",
+      "chip": "Mantenimiento",
+      "title-before": "Mantenimiento de paneles y ",
+      "title-accent": "sistemas solares",
+      "intro": "Hacemos mantenimiento preventivo y correctivo de sistemas fotovoltaicos y solares térmicos.",
+      "message": "Hola Soltherra, quiero cotizar el mantenimiento de mi sistema solar.",
+      "guide": {
+        "chip": "Qué revisamos",
+        "title": "En qué consiste el mantenimiento",
+        "sections": [
+          {
+            "title": "Sistemas fotovoltaicos",
+            "items": [
+              "Mediciones eléctricas de control.",
+              "Revisión de cableado, conexiones y protecciones.",
+              "Revisión del inversor y, si hay, del banco de baterías.",
+              "Monitoreo del rendimiento."
+            ]
+          },
+          {
+            "title": "Sistemas térmicos",
+            "items": [
+              "Estado de colectores y tanque.",
+              "Tuberías, conexiones y sedimentos.",
+              "Equipo de bombeo en piscinas."
+            ]
+          },
+          {
+            "title": "Señales de que toca revisar",
+            "text": [
+              "La factura sube sin cambiar tus hábitos, la aplicación muestra menos generación, el inversor marca alertas o el agua ya no calienta igual."
+            ]
+          }
+        ],
+        "faq-title": "Preguntas sobre mantenimiento",
+        "faq": [
+          {
+            "q": "¿Cada cuánto se hace?",
+            "a": "Depende del lugar, del polvo, de la vegetación y del tipo de sistema. En la primera revisión te proponemos una frecuencia."
+          },
+          {
+            "q": "¿Atienden sistemas instalados por otros?",
+            "a": "Cuéntanos qué equipo tienes y lo evaluamos."
+          },
+          {
+            "q": "¿Corrigen fallas?",
+            "a": "Sí, hacemos mantenimiento preventivo y correctivo."
+          }
+        ]
+      },
+      "faq": [
+        {
+          "q": "¿Cada cuánto se hace?",
+          "a": "Depende del lugar, del polvo, de la vegetación y del tipo de sistema. En la primera revisión te proponemos una frecuencia."
+        },
+        {
+          "q": "¿Atienden sistemas instalados por otros?",
+          "a": "Cuéntanos qué equipo tienes y lo evaluamos."
+        },
+        {
+          "q": "¿Corrigen fallas?",
+          "a": "Sí, hacemos mantenimiento preventivo y correctivo."
+        }
+      ],
+      "cta": {
+        "title": "¿Tu sistema rinde menos?",
+        "text": "Escríbenos y programamos una revisión.",
+        "button": "Pedir mantenimiento",
+        "message": "Hola Soltherra, quiero cotizar el mantenimiento de mi sistema solar."
+      }
+    },
+    "cargadores": {
+      "menu": "Cargadores para vehículos eléctricos",
+      "more": "Más sobre cargadores eléctricos",
+      "chip": "Movilidad eléctrica",
+      "title-before": "Cargadores para ",
+      "title-accent": "vehículos eléctricos",
+      "intro": "Instalamos puntos de carga en casas, edificios, empresas y parqueaderos, con protecciones eléctricas y puesta en marcha. También se pueden alimentar con tu sistema solar.",
+      "message": "Hola Soltherra, quiero cotizar un punto de carga para vehículo eléctrico.",
+      "guide": {
+        "chip": "Antes de instalar",
+        "title": "Qué revisamos para tu punto de carga",
+        "sections": [
+          {
+            "title": "La instalación eléctrica",
+            "items": [
+              "Capacidad disponible en el tablero.",
+              "Distancia entre el tablero y el parqueadero.",
+              "Protecciones y puesta a tierra necesarias."
+            ]
+          },
+          {
+            "title": "Tu uso",
+            "text": [
+              "El vehículo, los kilómetros que recorres y las horas disponibles para cargar definen la potencia del cargador."
+            ]
+          },
+          {
+            "title": "Con energía solar",
+            "text": [
+              "Si ya tienes paneles o piensas instalarlos, diseñamos la carga para aprovechar tu propia generación."
+            ]
+          }
+        ],
+        "faq-title": "Preguntas sobre puntos de carga",
+        "faq": [
+          {
+            "q": "¿Se puede instalar en un edificio?",
+            "a": "Sí, instalamos en edificios y parqueaderos. En propiedad horizontal conviene gestionar antes la autorización de la administración."
+          },
+          {
+            "q": "¿Necesito paneles solares?",
+            "a": "No. El cargador puede funcionar con la red y, si quieres, apoyarse en un sistema solar."
+          },
+          {
+            "q": "¿Cuánto cuesta?",
+            "a": "Depende del cargador, de la distancia al tablero y de las obras eléctricas. Lo cotizamos tras revisar el sitio."
+          }
+        ]
+      },
+      "faq": [
+        {
+          "q": "¿Se puede instalar en un edificio?",
+          "a": "Sí, instalamos en edificios y parqueaderos. En propiedad horizontal conviene gestionar antes la autorización de la administración."
+        },
+        {
+          "q": "¿Necesito paneles solares?",
+          "a": "No. El cargador puede funcionar con la red y, si quieres, apoyarse en un sistema solar."
+        },
+        {
+          "q": "¿Cuánto cuesta?",
+          "a": "Depende del cargador, de la distancia al tablero y de las obras eléctricas. Lo cotizamos tras revisar el sitio."
+        }
+      ],
+      "cta": {
+        "title": "¿Vas a cargar en casa o en tu empresa?",
+        "text": "Cuéntanos qué vehículo tienes y dónde parqueas.",
+        "button": "Cotizar cargador",
+        "message": "Hola Soltherra, quiero cotizar un punto de carga para vehículo eléctrico."
+      }
+    }
+  },
+  "hours": {
+    "title": "Horario de atención",
+    "lines": [
+      "Lunes a viernes: 7 a. m. a 5 p. m.",
+      "Sábado: 8 a. m. a 4 p. m.",
+      "Domingo: cerrado"
+    ]
   }
 }

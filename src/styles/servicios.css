@@ -287,3 +287,8 @@
     max-height: 520px;
   }
 }
+
+.gestiones__accion {
+  margin-top: 24px;
+  margin-bottom: 8px;
+}

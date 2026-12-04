@@ -24,8 +24,10 @@ function ConEnlaces({ texto }) {
 export default function Guia({ pagina }) {
   const { t } = useTranslation('global')
   if (!GUIAS_ACTIVAS.includes(pagina)) return null
-  const guia = t(`guide.${pagina}`, { returnObjects: true })
-  const id = `t-guia-${pagina}`
+  return <BloqueGuia guia={t(`guide.${pagina}`, { returnObjects: true })} id={`t-guia-${pagina}`} />
+}
+
+export function BloqueGuia({ guia, id }) {
   return (
     <section className="seccion guia" aria-labelledby={id}>
       <div className="contenedor guia__rejilla">
@@ -66,7 +68,7 @@ export default function Guia({ pagina }) {
             {guia.faq.map(({ q, a }) => (
               <details key={q}>
                 <summary>
-                  <h3>{q}</h3>
+                  <span className="guia__pregunta">{q}</span>
                 </summary>
                 <p>
                   <ConEnlaces texto={a} />

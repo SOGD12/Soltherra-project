@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { Icono } from './Iconos.jsx'
-import { Chip } from './Comunes.jsx'
+import { BotonWA, Chip } from './Comunes.jsx'
 import { gestiones } from '../data/contenido.js'
 
 export default function Gestiones() {
@@ -17,6 +17,9 @@ export default function Gestiones() {
               {t('engineering.title-before')}<em className="acento">{t('engineering.title-accent')}</em>{t('engineering.title-after')}
             </h1>
             <p>{t('engineering.subtitle')}</p>
+            <div className="gestiones__accion">
+              <BotonWA texto={t('whatsapp.quote')} mensaje={t('services.expert.message')} variante="boton--viva" />
+            </div>
           </div>
           <h2 className="sr">{t('engineering.list-title')}</h2>
           <ul className="gestiones__lista">
