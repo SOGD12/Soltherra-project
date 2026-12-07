@@ -150,6 +150,7 @@ const CLAVE_MIGA = {
   'como-funciona': 'menu.how-it-works',
   trabajos: 'menu.works',
   contacto: 'menu.contact',
+  about: 'footer.about',
   privacidad: 'footer.privacy',
   terminos: 'footer.terms',
   ...Object.fromEntries(PAGINAS_TEMA.map((p) => [p, `landing.${p}.menu`])),
@@ -165,7 +166,7 @@ export function datosEstructurados(pagina, base, idioma = 'es') {
   const { titulo, descripcion } = seoDe(pagina, idioma)
   const web = {
     '@context': 'https://schema.org',
-    '@type': pagina === 'contacto' ? 'ContactPage' : 'WebPage',
+    '@type': { contacto: 'ContactPage', about: 'AboutPage' }[pagina] ?? 'WebPage',
     '@id': `${urlPagina}#pagina`,
     url: urlPagina,
     name: titulo,

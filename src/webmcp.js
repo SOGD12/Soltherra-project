@@ -20,7 +20,7 @@ export function registerWebMcpTools() {
     },
     {
       name: 'go_to_page',
-      description: 'Opens a page of the Soltherra website: inicio (home), servicios, como-funciona, trabajos, contacto, calentadores (solar water heaters), piscinas (pool heating), mantenimiento (maintenance), cargadores (EV chargers), privacidad or terminos.',
+      description: 'Opens a page of the Soltherra website: inicio (home), servicios, como-funciona, trabajos, contacto, calentadores (solar water heaters), piscinas (pool heating), mantenimiento (maintenance), cargadores (EV chargers), about (who we are), privacidad (privacy) or terminos (terms).',
       inputSchema: {
         type: 'object',
         properties: { page: { type: 'string', enum: PAGINAS, description: 'Page to open' } },

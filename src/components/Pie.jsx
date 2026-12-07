@@ -84,9 +84,9 @@ export default function Pie() {
       </p>
       <div className="contenedor">
         <p className="pie__legal">
-          {t('footer.legal')} <a href={enlace('/#nosotros')}>{t('footer.about')}</a> ·{' '}
+          {t('footer.legal')} <a href={enlace('/about')}>{t('footer.about')}</a> ·{' '}
           <a href={enlace('/privacidad')}>{t('footer.privacy')}</a> ·{' '}
-          <a href={enlace('/terminos')}>{t('footer.terms')}</a> ·{' '}
+          <a href={enlace('/terms')}>{t('footer.terms')}</a> ·{' '}
           <button type="button" className="pie__cookies" onClick={() => window.dispatchEvent(new Event(EVENTO_ABRIR))}>
             {t('footer.cookies')}
           </button>

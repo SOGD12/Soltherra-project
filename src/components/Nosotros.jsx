@@ -3,14 +3,15 @@ import { Icono } from './Iconos.jsx'
 import { Chip } from './Comunes.jsx'
 import inicio from '../data/imagenes/inicio.json'
 
-export default function Nosotros() {
+// `heading` is "h1" on /about, where this section opens the page; on the home page it stays an h2.
+export default function Nosotros({ heading = 'h2' }) {
   const { t } = useTranslation('global')
   return (
     <section className="seccion nosotros" id="nosotros">
       <div className="contenedor nosotros__rejilla">
         <div className="nosotros__texto">
-          <Chip as="h2">{t('home.about.chip')}</Chip>
-          <p className="destacado" data-llenar>
+          <Chip as={heading}>{t('home.about.chip')}</Chip>
+          <p className="destacado" data-llenar={heading === 'h2' || undefined}>
             {t('home.about.highlight')}
           </p>
           <p>

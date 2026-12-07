@@ -7,6 +7,7 @@ import { DOMINIO_POR_DEFECTO as SEO_DOMINIO, altSocial, datosEmpresa, datosEstru
 import { HREFLANG, IDIOMAS, LOCALE_OG, PAGINAS, rutaDe, slugDe, versiones } from './src/rutas.js'
 import { DIRECCION, TEL, TEL2, CORREO, FICHA_GOOGLE } from './src/data/contenido.js'
 import TRABAJOS from './src/data/imagenes/trabajos.json' with { type: 'json' }
+import { buildMcpData, buildServerCard } from './src/mcp.js'
 
 const DOMINIO_POR_DEFECTO = SEO_DOMINIO
 
@@ -204,6 +205,7 @@ ${links('en').join('\n')}
 ## Más
 
 - [Sitemap](${base}/sitemap.xml)
+- Servidor MCP (solo lectura): ${base}/mcp (ficha: ${base}/.well-known/mcp/server-card.json)
 - Cada página tiene versión en Markdown: pídela con la cabecera "Accept: text/markdown" o añade .md a la ruta (inicio: ${base}/index.md; inglés: ${base}/en/index.md).
 - Uso del contenido: ver Content-Signal en robots.txt.
 `,
@@ -254,6 +256,12 @@ DirectoryIndex index.html
   RewriteRule ^ / [R=301,L]
   RewriteCond %{THE_REQUEST} \\s/en/index\\.html[\\s?]
   RewriteRule ^ /en/ [R=301,L]
+
+  # Old address of the terms page
+  RewriteRule ^terminos(\\.html|\\.md)?/?$ /terms [R=301,L]
+
+  # MCP server (see server/mcp.php); the card that announces it is /.well-known/mcp/server-card.json
+  RewriteRule ^mcp/?$ mcp.php [L]
 
   # /servicios.html -> /servicios
   RewriteCond %{THE_REQUEST} \\s/([^.?\\s]+)\\.html[\\s?]
@@ -311,6 +319,12 @@ ${Object.entries(CABECERAS)
   <FilesMatch "\\.(html|md)$">
     Header set Cache-Control "no-cache"
   </FilesMatch>
+
+  # Browser-based agents read the MCP Server Card from other origins
+  <FilesMatch "^server-card\\.json$">
+    Header set Access-Control-Allow-Origin "*"
+    Header set Cache-Control "public, max-age=3600"
+  </FilesMatch>
 </IfModule>
 `
 
@@ -337,8 +351,23 @@ function cabeceras() {
   }
 }
 
+// MCP: the endpoint (dist/mcp.php) and its Server Card come from the same data (src/mcp.js), so they cannot drift apart.
+function mcp(siteUrl) {
+  const base = (siteUrl || DOMINIO_POR_DEFECTO).replace(/\/$/, '')
+  return {
+    name: 'soltherra-mcp',
+    apply: 'build',
+    generateBundle() {
+      const data = JSON.stringify(buildMcpData(base))
+      const php = readFileSync(new URL('./server/mcp.php', import.meta.url), 'utf8')
+      this.emitFile({ type: 'asset', fileName: 'mcp.php', source: php.replace('__MCP_DATA__', () => data) })
+      this.emitFile({ type: 'asset', fileName: '.well-known/mcp/server-card.json', source: `${JSON.stringify(buildServerCard(base), null, 2)}\n` })
+    },
+  }
+}
+
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), 'VITE_')
-  return { plugins: [react(), prerender(), seo(env.VITE_SITE_URL ?? ''), cabeceras(), paginas()] }
+  return { plugins: [react(), prerender(), seo(env.VITE_SITE_URL ?? ''), cabeceras(), paginas(), mcp(env.VITE_SITE_URL ?? '')] }
 })

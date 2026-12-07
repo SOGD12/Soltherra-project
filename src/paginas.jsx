@@ -79,6 +79,13 @@ export const CONTENIDO_DE_PAGINA = {
     </>
   ),
   ...Object.fromEntries(PAGINAS_TEMA.map((p) => [p, () => <PaginaTema clave={p} />])),
+  about: () => (
+    <>
+      <Nosotros heading="h1" />
+      <MisionVision />
+      <LlamadaExperto clave="works.expert" />
+    </>
+  ),
   privacidad: () => <Privacidad />,
   terminos: () => <Terms />,
   // Cualquier dirección que no existe (el servidor la entrega con estado 404, ver ruta.js)

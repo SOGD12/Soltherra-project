@@ -3,7 +3,7 @@ import { sincronizarIdioma } from './i18n.js'
 import { PAGINAS, idiomaDeRuta, resolverRuta, rutaDe } from './rutas.js'
 
 // Páginas del sitio, con rutas limpias por idioma (ver rutas.js): / (inicio), /servicios, /como-funciona, /trabajos,
-// /contacto, /privacidad, /terminos y sus equivalentes en inglés bajo /en. Un #ancla opcional (/servicios#termico) baja a
+// /contacto, /about, /privacidad, /terms y sus equivalentes en inglés bajo /en. Un #ancla opcional (/servicios#termico) baja a
 // un bloque de la página. Hace falta que el alojamiento devuelva la página pre-renderizada de cada ruta (ver el .htaccess
 // que genera vite.config.js; Vite ya lo hace en desarrollo).
 export { PAGINAS }
