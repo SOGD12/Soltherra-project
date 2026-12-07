@@ -13,7 +13,8 @@ export default function Idioma({ className = '' }) {
       {IDIOMAS.map((l) => (
         <a
           key={l}
-          href={rutaDe(pagina, l) + (ancla ? `#${ancla}` : '')}
+          href={rutaDe(pagina, l)}
+          data-section={ancla || undefined}
           lang={l}
           hrefLang={HREFLANG[l]}
           aria-current={i18n.language === l ? 'true' : undefined}

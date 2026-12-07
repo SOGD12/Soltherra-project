@@ -98,10 +98,10 @@ export default function Trabajos() {
           <nav ref={barra} className={['trabajos__barra', pegada && 'trabajos__barra--pegada', fin && 'trabajos__barra--fuera'].filter(Boolean).join(' ')} aria-label={t('works.tablist-label')}>
             <div className="pestanas" ref={menu}>
               {categorias.map(([clave, icono]) => (
-                <a key={clave} href={`#obras-${clave}`} className="pestanas__boton" aria-current={actual === clave ? 'true' : undefined}>
+                <button key={clave} type="button" className="pestanas__boton" onClick={() => document.getElementById(`obras-${clave}`)?.scrollIntoView()} aria-current={actual === clave ? 'true' : undefined}>
                   <Icono nombre={icono} />
                   <span>{t(`works.categories.${clave}`)}</span>
-                </a>
+                </button>
               ))}
             </div>
           </nav>

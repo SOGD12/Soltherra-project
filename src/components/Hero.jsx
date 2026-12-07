@@ -64,9 +64,9 @@ export default function Hero() {
           </a>
         </div>
       </div>
-      <a className="hero__bajar" href="#cinta" aria-label={t('home.hero.scroll-down')}>
+      <button type="button" className="hero__bajar" onClick={() => document.getElementById('cinta')?.scrollIntoView()} aria-label={t('home.hero.scroll-down')}>
         <Icono nombre="south" />
-      </a>
+      </button>
     </section>
   )
 }

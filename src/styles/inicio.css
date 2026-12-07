@@ -78,6 +78,9 @@
 }
 
 .hero__bajar {
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
   position: absolute;
   left: 50%;
   bottom: 24px;

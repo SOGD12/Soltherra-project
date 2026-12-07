@@ -202,7 +202,7 @@ export function datosEstructurados(pagina, base, idioma = 'es') {
         serviceType: serviceType[idioma],
         provider: empresa,
         areaServed: AREA_SERVIDA,
-        url: `${urlPagina}#${id}`,
+        url: urlPagina,
       })),
     })
   }

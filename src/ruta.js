@@ -3,8 +3,8 @@ import { sincronizarIdioma } from './i18n.js'
 import { PAGINAS, idiomaDeRuta, resolverRuta, rutaDe } from './rutas.js'
 
 // Páginas del sitio, con rutas limpias por idioma (ver rutas.js): / (inicio), /servicios, /como-funciona, /trabajos,
-// /contacto, /about, /privacidad, /terms y sus equivalentes en inglés bajo /en. Un #ancla opcional (/servicios#termico) baja a
-// un bloque de la página. Hace falta que el alojamiento devuelva la página pre-renderizada de cada ruta (ver el .htaccess
+// /contacto, /about, /privacidad, /terms y sus equivalentes en inglés bajo /en. Un bloque de la página (data-section en el
+// enlace) se guarda en history.state, así la dirección no lleva #; los #ancla de enlaces antiguos siguen funcionando. Hace falta que el alojamiento devuelva la página pre-renderizada de cada ruta (ver el .htaccess
 // que genera vite.config.js; Vite ya lo hace en desarrollo).
 export { PAGINAS }
 
@@ -20,7 +20,9 @@ export const fijarPaginaServidor = (pagina, idioma = 'es') => {
   idiomaServidor = idioma
 }
 
-const leer = () => `${paginaDe(window.location.pathname)}|${idiomaDeRuta(window.location.pathname)}|${window.location.hash.slice(1)}`
+const currentSection = () => window.history.state?.section || window.location.hash.slice(1)
+
+const leer = () => `${paginaDe(window.location.pathname)}|${idiomaDeRuta(window.location.pathname)}|${currentSection()}`
 
 const suscribir = (aviso) => {
   // Antes de avisar de la nueva dirección se pone su idioma, para que la página nueva se pinte ya en él.
@@ -38,13 +40,17 @@ const suscribir = (aviso) => {
   }
 }
 
-/** Cambia de página sin recargar. Si ya se está en esa misma dirección, solo vuelve arriba. */
-export function navegar(destino) {
+/** Cambia de página sin recargar; `section` es el id del bloque al que bajar. Si ya se está ahí, vuelve a ese bloque o arriba. */
+export function navegar(destino, section) {
   const url = new URL(destino, window.location.href)
-  const igual = url.pathname === window.location.pathname && url.hash === window.location.hash
-  if (igual) return window.scrollTo({ top: 0, behavior: 'instant' })
+  const target = section || url.hash.slice(1)
+  const igual = url.pathname === window.location.pathname && target === currentSection()
+  if (igual) {
+    const block = target && document.getElementById(target)
+    return block ? block.scrollIntoView() : window.scrollTo({ top: 0, behavior: 'instant' })
+  }
   const sitio = resolverRuta(url.pathname)
-  window.history.pushState(null, '', (sitio ? rutaDe(sitio.pagina, sitio.idioma) : url.pathname) + url.hash)
+  window.history.pushState(target ? { section: target } : null, '', sitio ? rutaDe(sitio.pagina, sitio.idioma) : url.pathname)
   window.dispatchEvent(new Event('navegar'))
 }
 
@@ -58,7 +64,7 @@ function interceptar(e) {
   // Solo las rutas del sitio; un enlace a /img/ficha.pdf o similar se deja al navegador.
   if (!resolverRuta(url.pathname)) return
   e.preventDefault()
-  navegar(url.pathname + url.hash)
+  navegar(url.pathname + url.hash, a.dataset.section)
 }
 
 // En el servidor, la página fijada; al hidratar en el navegador, la de la dirección actual (coincide con el HTML pre-renderizado de esa ruta).

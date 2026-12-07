@@ -50,5 +50,12 @@ export function localizar(href, idioma) {
   return destino ? rutaDe(destino.pagina, idioma) + resto : href
 }
 
+/** Link props for a block inside a page, with no "#" in the address: sectionLink('/servicios#termico') ->
+ *  { href: '/servicios', 'data-section': 'termico' }. ruta.js reads data-section on click and scrolls to that block. */
+export function sectionLink(to) {
+  const [href, section] = to.split('#')
+  return { href, 'data-section': section || undefined }
+}
+
 /** Las versiones de una página en todos los idiomas: [{ idioma, hreflang, ruta }]. */
 export const versiones = (pagina) => IDIOMAS.map((idioma) => ({ idioma, hreflang: HREFLANG[idioma], ruta: rutaDe(pagina, idioma) }))

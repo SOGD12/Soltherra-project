@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { Icono } from './Iconos.jsx'
 import { Chip } from './Comunes.jsx'
 import useEnlace from '../hooks/useEnlace.js'
+import { sectionLink } from '../rutas.js'
 
 // Resumen de Inicio para quien llega sin pasar por Servicios: un bloque por servicio (enlaza a su ancla en /servicios)
 // y los cinco pasos del proceso (enlaza a /como-funciona). Los textos salen de home.overview y home.process.
@@ -36,7 +37,7 @@ export default function Resumen() {
                 </span>
                 <h3>{t(`home.overview.items.${clave}.title`)}</h3>
                 <p>{t(`home.overview.items.${clave}.text`)}</p>
-                <a className="enlace" href={enlace(href)}>
+                <a className="enlace" {...sectionLink(enlace(href))}>
                   <span>{t(`home.overview.items.${clave}.link`)}</span>
                   <Icono nombre="arrow_outward" />
                 </a>
