@@ -64,8 +64,8 @@
     },
     "about": {
       "chip": "¿Quiénes somos?",
-      "highlight": "Somos una empresa especializada en el diseño, instalación y mantenimiento de sistemas solares fotovoltaicos y sistemas solares térmicos.",
-      "text": "Ofrecemos soluciones energéticas sostenibles, eficientes y personalizadas para hogares, empresas e instituciones. Soltherra acompaña a sus clientes desde la ingeniería hasta la puesta en marcha, garantizando cumplimiento normativo, ahorro económico y reducción del impacto ambiental.",
+      "highlight": "Soltherra S.A.S. es una empresa de energía solar con sede en Cali, Colombia, especializada en el diseño, instalación y mantenimiento de sistemas solares fotovoltaicos y solares térmicos.",
+      "text": "Ofrecemos soluciones energéticas sostenibles, eficientes y personalizadas para hogares, empresas e instituciones. Soltherra S.A.S. (Soltherra SAS) acompaña a sus clientes desde la ingeniería hasta la puesta en marcha, garantizando cumplimiento normativo, ahorro económico y reducción del impacto ambiental. Estamos ubicados en Cali e instalamos en toda Colombia: hemos trabajado en Cali, Popayán, Bogotá y otras ciudades.",
       "audience-label": "Para quién trabajamos",
       "homes": "Hogares",
       "companies": "Empresas",
@@ -423,7 +423,7 @@
     "gallery-title": "Obras por tipo de sistema",
     "catalog": {
       "coverage-title": "Sede en Cali",
-      "coverage-text": "Trabajamos en todo Colombia."
+      "coverage-text": "Instalamos en toda Colombia: hemos trabajado en Cali, Popayán, Bogotá y otras ciudades."
     }
   },
   "contact": {
@@ -549,8 +549,8 @@
       "title": "Página no encontrada | Soltherra"
     },
     "inicio": {
-      "title": "Paneles solares en Cali: instalación | Soltherra",
-      "description": "Instalamos paneles solares en Cali para hogares, empresas e instituciones: ingeniería, trámites, instalación y mantenimiento. Cotiza por WhatsApp."
+      "title": "Soltherra S.A.S.: paneles solares en Cali",
+      "description": "Soltherra S.A.S. instala paneles solares en Cali para hogares, empresas e instituciones: ingeniería, trámites, instalación y mantenimiento. Cotiza por WhatsApp."
     },
     "servicios": {
       "title": "Servicios de energía solar para casas y empresas | Soltherra",
@@ -565,11 +565,11 @@
       "description": "Fotos de instalaciones reales de Soltherra: paneles, inversores, baterías, colectores térmicos y mantenimiento de sistemas solares."
     },
     "contacto": {
-      "title": "Contacto, horario y cotización en Cali | Soltherra",
-      "description": "Escríbenos por WhatsApp al +57 313 813 0046 y un experto te responde, o visita nuestra sede en la Calle 28 N.º 86-70, Cali."
+      "title": "Contacto, horario y cotización en Cali | Soltherra S.A.S.",
+      "description": "Estamos en Cali e instalamos en toda Colombia. Escríbenos por WhatsApp al +57 313 813 0046 y un experto te responde."
     },
     "about": {
-      "title": "Quiénes somos: energía solar en Cali | Soltherra",
+      "title": "Quiénes somos: Soltherra S.A.S., energía solar en Cali",
       "description": "Conoce a Soltherra S.A.S., empresa de Cali que diseña, instala y mantiene sistemas solares en Colombia: quiénes somos, misión y visión."
     },
     "terminos": {
@@ -814,7 +814,7 @@
         },
         {
           "q": "¿Dónde están ubicados?",
-          "a": "Nuestra oficina está en la Calle 28 N.º 86-70, en Cali, Valle del Cauca. También puedes llamarnos o escribirnos al +57 313 813 0046 o al correo soltherra23@gmail.com."
+          "a": "Estamos ubicados en la Calle 28 N.º 86-70, en Cali, Valle del Cauca, e instalamos en toda Colombia. Escríbenos o llámanos al +57 313 813 0046 o al correo soltherra23@gmail.com y coordinamos."
         },
         {
           "q": "¿Puedo cotizar solo el mantenimiento o los trámites?",

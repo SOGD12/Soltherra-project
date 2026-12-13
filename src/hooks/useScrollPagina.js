@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
-import { aplicarSeo } from '../seo.js'
+import { aplicarSeo } from '../seo/meta.js'
 
 /** Baja al bloque pedido y lo mantiene en su sitio un instante mientras cargan fuentes e imágenes.
  *  Devuelve una función que cancela esa vigilancia. */

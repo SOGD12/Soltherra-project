@@ -58,7 +58,7 @@ export default function Pie() {
               ))}
             </ul>
           </nav>
-          {/* Nombre, dirección y teléfono visibles en todas las páginas: coinciden con los del JSON-LD (seo.js) y con /contacto. */}
+          {/* Nombre, dirección y teléfono visibles en todas las páginas: coinciden con los del JSON-LD (src/seo/schema.js) y con /contacto. */}
           <address className="pie__contacto">
             <p className="pie__titulo">{t('footer.contact')}</p>
             <ul>

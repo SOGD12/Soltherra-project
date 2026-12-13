@@ -4,7 +4,7 @@ import { Chip } from './Comunes.jsx'
 import { soluciones } from '../data/contenido.js'
 import fotos from '../data/imagenes/soluciones.json'
 import useEnlace from '../hooks/useEnlace.js'
-import { sectionLink } from '../rutas.js'
+import { sectionLink } from '../routing/rutas.js'
 
 export default function Soluciones() {
   const { t } = useTranslation('global')

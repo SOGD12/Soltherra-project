@@ -5,7 +5,7 @@ import AvisoCookies from './components/AvisoCookies.jsx'
 import useProgresoScroll from './hooks/useProgresoScroll.js'
 import useAnimaciones from './hooks/useAnimaciones.js'
 import useScrollPagina from './hooks/useScrollPagina.js'
-import useRuta from './ruta.js'
+import useRuta from './routing/ruta.js'
 import { CONTENIDO_DE_PAGINA } from './paginas.jsx'
 
 export default function App() {

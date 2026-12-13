@@ -1,6 +1,6 @@
 <?php
 // Public MCP server (Streamable HTTP, stateless, JSON responses), served at /mcp. Read-only: it stores and sends nothing.
-// This is the source: `vite build` fills in the data from src/mcp.js and writes dist/mcp.php.
+// This is the source: `vite build` fills in the data from src/mcp/data.js and writes dist/mcp.php.
 
 const PROTOCOL_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 const MAX_BODY_BYTES = 16384;

@@ -1,9 +1,9 @@
 import { Fragment } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Chip } from './Comunes.jsx'
-import { GUIAS_ACTIVAS } from '../seo.js'
+import { GUIAS_ACTIVAS } from '../seo/meta.js'
 import useEnlace from '../hooks/useEnlace.js'
-import { sectionLink } from '../rutas.js'
+import { sectionLink } from '../routing/rutas.js'
 
 // Convierte "[texto](/ruta)" en enlaces internos (ruta.js los intercepta y cambia de página sin recargar).
 function ConEnlaces({ texto }) {

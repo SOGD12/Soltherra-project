@@ -1,8 +1,8 @@
 // Data for the public MCP server (server/mcp.php) and its Server Card. Only used at build time (vite.config.js).
 // Read-only, like the in-browser tools in webmcp.js: nothing is ever sent on the visitor's behalf.
-import { TEL, TEL2, WA, CORREO, DIRECCION } from './data/contenido.js'
-import { IDIOMAS, PAGINAS } from './rutas.js'
-import { seoDe } from './seo.js'
+import { TEL, TEL2, WA, CORREO, DIRECCION } from '../data/contenido.js'
+import { IDIOMAS, PAGINAS } from '../routing/rutas.js'
+import { seoDe } from '../seo/meta.js'
 
 const SERVER_INFO = { name: 'soltherra', title: 'Soltherra - Energía solar', version: '1.0.0' }
 const DESCRIPTION = 'Read-only information about Soltherra S.A.S., a solar energy company in Cali, Colombia: pages, contact details and a WhatsApp quote link.'

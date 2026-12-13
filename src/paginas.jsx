@@ -20,7 +20,7 @@ import NoEncontrada from './components/NoEncontrada.jsx'
 import { LlamadaExperto } from './components/Comunes.jsx'
 import Guia from './components/Guia.jsx'
 import PaginaTema from './components/PaginaTema.jsx'
-import { PAGINAS_TEMA } from './rutas.js'
+import { PAGINAS_TEMA } from './routing/rutas.js'
 
 // Cada página trae sus estilos desde src/styles/<página>.css; lo que se comparte está en src/styles/base.css (ver main.jsx).
 import './styles/inicio.css'
@@ -32,7 +32,7 @@ import './styles/privacidad.css'
 import './styles/tema.css'
 import './styles/plegables.css' // al final: ajustes para plegables y doble pantalla
 
-// Qué secciones forman cada página. Para añadir una página: una entrada aquí, otra en seo.js y su nombre en ruta.js.
+// Qué secciones forman cada página. Para añadir una página: una entrada aquí, otra en languages/*/global.json (seo) y su nombre en routing/rutas.js.
 // Cada pestaña del menú es una página: solo se monta lo suyo, así no carga todo en un mismo lugar.
 export const CONTENIDO_DE_PAGINA = {
   inicio: () => (

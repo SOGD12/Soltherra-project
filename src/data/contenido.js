@@ -2,7 +2,7 @@ export const TEL = '+57 313 813 0046'
 export const TEL2 = '+57 312 878 7181'
 export const WA ='https://wa.me/573138130046'
 export const CORREO = 'soltherra23@gmail.com'
-// Una sola forma de escribir la dirección en todo el sitio (en el JSON-LD va como "Calle 28 # 86-70", ver seo.js).
+// Una sola forma de escribir la dirección en todo el sitio (en el JSON-LD va como "Calle 28 # 86-70", ver src/seo/schema.js).
 export const DIRECCION = 'Calle 28 N.º 86-70, Cali'
 /** Enlace de WhatsApp con el texto ya escrito (el texto sale de global.json en el idioma elegido). */
 export const wa = (texto) => `${WA}?text=${encodeURIComponent(texto)}`

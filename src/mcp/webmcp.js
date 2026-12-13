@@ -1,6 +1,6 @@
-import { TEL, TEL2, CORREO, DIRECCION, WA, wa } from './data/contenido.js'
-import { PAGINAS, navegar } from './ruta.js'
-import { rutaDe } from './rutas.js'
+import { TEL, TEL2, CORREO, DIRECCION, WA, wa } from '../data/contenido.js'
+import { PAGINAS, navegar } from '../routing/ruta.js'
+import { rutaDe } from '../routing/rutas.js'
 
 // WebMCP: exposes tools to in-browser agents (navigator.modelContext). Does nothing if the browser lacks support.
 // Read-only and navigation only: it never submits data on the visitor's behalf; contact goes through a WhatsApp link.

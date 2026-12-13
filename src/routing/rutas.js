@@ -1,5 +1,5 @@
-// Rutas del sitio por idioma. No depende de React ni del navegador: lo usan el navegador (ruta.js), el
-// pre-renderizado (entry-server.jsx) y vite.config.js (archivos, sitemap, hreflang y .htaccess).
+// Rutas del sitio por idioma. No depende de React ni del navegador: lo usan el navegador (routing/ruta.js), el
+// pre-renderizado (entry-server.jsx) y build/ (archivos, sitemap, hreflang y .htaccess).
 //
 // Español en la raíz (/servicios) e inglés bajo /en (/en/services). Cada idioma tiene su propia dirección:
 // así los buscadores pueden indexar los dos y enlazarlos entre sí con hreflang.

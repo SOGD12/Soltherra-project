@@ -64,8 +64,8 @@
     },
     "about": {
       "chip": "Who are we?",
-      "highlight": "We are a company specialized in the design, installation and maintenance of photovoltaic and solar thermal systems.",
-      "text": "We offer sustainable, efficient and customized energy solutions for homes, businesses and institutions. Soltherra supports its clients from engineering through commissioning, ensuring regulatory compliance, economic savings and a lower environmental impact.",
+      "highlight": "Soltherra S.A.S. is a solar energy company based in Cali, Colombia, specialized in the design, installation and maintenance of photovoltaic and solar thermal systems.",
+      "text": "We offer sustainable, efficient and customized energy solutions for homes, businesses and institutions. Soltherra S.A.S. (Soltherra SAS) supports its clients from engineering through commissioning, ensuring regulatory compliance, economic savings and a lower environmental impact. We are based in Cali and install across Colombia: we have worked in Cali, Popayán, Bogotá and other cities.",
       "audience-label": "Who we work for",
       "homes": "Homes",
       "companies": "Businesses",
@@ -569,7 +569,7 @@
     "gallery-title": "Projects by system type",
     "catalog": {
       "coverage-title": "Based in Cali",
-      "coverage-text": "We work across Colombia."
+      "coverage-text": "We install across Colombia: we have worked in Cali, Popayán, Bogotá and other cities."
     }
   },
   "contact": {
@@ -695,7 +695,7 @@
       "title": "Page not found | Soltherra"
     },
     "about": {
-      "title": "About us: solar energy in Cali | Soltherra",
+      "title": "About Soltherra S.A.S.: solar energy in Cali",
       "description": "Meet Soltherra S.A.S., a company from Cali that designs, installs and maintains solar systems in Colombia: who we are, mission and vision."
     },
     "terminos": {
@@ -703,8 +703,8 @@
       "description": "Terms of use for the Soltherra S.A.S. website: scope of the information, quotes, intellectual property and governing law."
     },
     "inicio": {
-      "title": "Solar panels in Cali: installation | Soltherra",
-      "description": "Solar panel installation in Cali for homes, businesses and institutions: engineering, permits, installation and maintenance. Quote on WhatsApp."
+      "title": "Soltherra S.A.S.: solar panels in Cali",
+      "description": "Soltherra S.A.S. installs solar panels in Cali for homes, businesses and institutions: engineering, permits, installation and maintenance. Quote on WhatsApp."
     },
     "servicios": {
       "title": "Solar energy services for homes and businesses | Soltherra",
@@ -719,8 +719,8 @@
       "description": "Photos of real Soltherra installations: panels, inverters, batteries, solar thermal collectors and maintenance of solar systems."
     },
     "contacto": {
-      "title": "Contact, opening hours and quote in Cali | Soltherra",
-      "description": "Message us on WhatsApp at +57 313 813 0046 and an expert will reply to your solar project, or visit our office at Calle 28 N.º 86-70, Cali."
+      "title": "Contact, opening hours and quote in Cali | Soltherra S.A.S.",
+      "description": "We are in Cali and install across Colombia. Message us on WhatsApp at +57 313 813 0046 and an expert will reply to your solar project."
     },
     "privacidad": {
       "title": "Privacy policy and personal data | Soltherra",
@@ -997,7 +997,7 @@
         },
         {
           "q": "Where are you located?",
-          "a": "Our office is at Calle 28 N.º 86-70, in Cali, Valle del Cauca. You can also call or message us at +57 313 813 0046 or email soltherra23@gmail.com."
+          "a": "We are located at Calle 28 N.º 86-70, in Cali, Valle del Cauca, and we install across Colombia. Message or call us at +57 313 813 0046 or email soltherra23@gmail.com and we will arrange it."
         },
         {
           "q": "Can I get a quote just for maintenance or procedures?",

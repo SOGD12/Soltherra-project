@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { IDIOMAS } from '../i18n.js'
-import { HREFLANG, rutaDe } from '../rutas.js'
-import { usePaginaActual } from '../ruta.js'
+import { HREFLANG, rutaDe } from '../routing/rutas.js'
+import { usePaginaActual } from '../routing/ruta.js'
 
 /** Selector de idioma (español / inglés). Cada idioma es un enlace a la misma página en ese idioma (/servicios y /en/services):
  *  el idioma lo decide la dirección, así que cada versión se puede compartir, indexar y abrir directamente. */

@@ -1,5 +1,5 @@
 import { useEffect, useSyncExternalStore } from 'react'
-import { sincronizarIdioma } from './i18n.js'
+import { sincronizarIdioma } from '../i18n.js'
 import { PAGINAS, idiomaDeRuta, resolverRuta, rutaDe } from './rutas.js'
 
 // Páginas del sitio, con rutas limpias por idioma (ver rutas.js): / (inicio), /servicios, /como-funciona, /trabajos,

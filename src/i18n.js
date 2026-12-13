@@ -2,12 +2,12 @@ import i18next from 'i18next'
 
 import global_es from './languages/es/global.json'
 import global_en from './languages/en/global.json'
-import { IDIOMAS, idiomaDeRuta } from './rutas.js'
+import { IDIOMAS, idiomaDeRuta } from './routing/rutas.js'
 
 export { IDIOMAS }
 const HTML_LANG = { es: 'es-CO', en: 'en' }
 
-// El idioma lo decide la dirección: /en/... en inglés, todo lo demás en español (ver rutas.js). Así cada idioma
+// El idioma lo decide la dirección: /en/... en inglés, todo lo demás en español (ver routing/rutas.js). Así cada idioma
 // tiene su propia URL, que los buscadores pueden indexar. En el servidor se fija al pre-renderizar (entry-server.jsx).
 const idiomaInicial = () => (typeof window === 'undefined' ? 'es' : idiomaDeRuta(window.location.pathname))
 
